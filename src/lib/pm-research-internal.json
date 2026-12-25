@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "brand": "endurace.pro",
+    "role": "Product Manager",
+    "roleKo": "프로덕트 매니저",
+    "updatedAt": "2026-12-25",
+    "roleFocus": [
+      {
+        "en": "Discovery to registration: race pages, search and entry paths",
+        "ko": "탐색에서 신청까지: 레이스 페이지·검색·신청 경로"
+      },
+      {
+        "en": "Listing quality and organiser onboarding",
+        "ko": "리스팅 품질과 주최자 온보딩"
+      },
+      {
+        "en": "Friction research with runners and organisers",
+        "ko": "러너·주최자 마찰 조사"
+      },
+      {
+        "en": "Specs, prototypes and experiment validation",
+        "ko": "스펙·프로토타입·실험 검증"
+      }
+    ],
+    "facts": [
+      {
+        "en": "endurace.pro is a free global endurance race calendar with 4,642 public race pages and 87 organiser pages (Dec 2026).",
+        "ko": "endurace.pro는 4,642개 공개 레이스 페이지와 87개 주최자 페이지를 가진 무료 글로벌 지구력 대회 캘린더입니다(2026년 12월 기준)."
+      },
+      {
+        "en": "Organisers list a race free; the optional registration console costs 5.99% per paid entry with a ₹0 booking fee for athletes.",
+        "ko": "주최자는 대회를 무료로 등록하고, 선택형 참가신청 콘솔은 유료 참가 1건당 5.99%이며 선수 예약 수수료는 ₹0입니다."
+      },
+      {
+        "en": "Most race pages send runners to the organiser’s own registration page; endurace does not process that payment.",
+        "ko": "대부분의 레이스 페이지는 러너를 주최자의 신청 페이지로 보내며, endurace는 그 결제를 처리하지 않습니다."
+      },
+      {
+        "en": "Rivals publish their own listing counts: Find a Race 1,712, RaceRaves 10,000, MarathonGuide 15,000, Ahotu 78,413.",
+        "ko": "경쟁사 공개 리스팅 수: Find a Race 1,712, RaceRaves 10,000, MarathonGuide 15,000, Ahotu 78,413."
+      },
+      {
+        "en": "Own audit (Dec 2026): the events grid still shows a default 05:30 start time and marks a sold-out IRONMAN race as Free.",
+        "ko": "자체 점검(2026년 12월): 대회 목록이 기본 시작 시각 05:30을 그대로 보여주고, 매진된 IRONMAN 대회를 무료로 표시합니다."
+      }
+    ]
+  }
+}

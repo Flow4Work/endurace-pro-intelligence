@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+ <defs>
+  <linearGradient id="cb" x1="10" y1="13" x2="54" y2="51" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6cb4ff"/><stop offset=".5" stop-color="#287aff"/><stop offset="1" stop-color="#1554c0"/></linearGradient>
+  <linearGradient id="cy" x1="11.8" y1="21.2" x2="24.4" y2="30.6" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffec9e"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+  <filter id="cs" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#0f3b8c" flood-opacity=".25"/></filter>
+ </defs>
+ <g filter="url(#cs)">
+  <rect x="4.5" y="13" width="55" height="38" rx="9" fill="url(#cb)"/>
+  <path d="M13.5 13 H50.5 C54.2 13 57 15.3 58.4 18.6 C46 21.8 32 23.2 18 22.6 C12.6 22.4 8.7 21.3 5 19.5 C6.4 15.8 9.6 13 13.5 13 Z" fill="#fff" opacity=".18"/>
+  <rect x="5.5" y="32.4" width="53" height="5.6" fill="#fff" opacity=".22"/>
+  <rect x="11.8" y="21.2" width="12.6" height="9.4" rx="2.8" fill="url(#cy)"/>
+  <path d="M11.8 25.9 H24.4 M18.1 21.2 V30.6" stroke="#b45309" stroke-opacity=".55" stroke-width="1.1"/>
+  <circle cx="42.2" cy="43.8" r="4.4" fill="#ff5c5c"/>
+  <circle cx="47.8" cy="43.8" r="4.4" fill="#ffd23f"/>
+  <path d="M14 17.2 H31" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+ </g>
+</svg>

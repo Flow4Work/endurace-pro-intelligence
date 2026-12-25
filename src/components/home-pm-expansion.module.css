@@ -1,0 +1,126 @@
+.endurace {
+  background: var(--db-blue);
+}
+
+.ahotu {
+  background: color-mix(in srgb, var(--db-text) 33%, var(--db-track));
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 9px;
+  margin: 0;
+  margin-inline-start: auto;
+  justify-content: flex-end;
+  padding: 0;
+  list-style: none;
+  color: var(--db-muted);
+  font-size: 10px;
+  line-height: 15px;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend li > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+}
+
+.chart {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+  min-height: 0;
+}
+
+.chart figcaption {
+  color: var(--db-muted);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.groups {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: minmax(84px, 1fr) auto;
+  gap: 6px;
+  margin: 0;
+}
+
+.groups > div {
+  display: grid;
+  grid-row: 1 / -1;
+  grid-template-rows: subgrid;
+  min-width: 0;
+}
+
+.groups dt {
+  grid-row: 2;
+  color: var(--db-text);
+  font-size: 11px;
+  line-height: 15px;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.pair {
+  display: grid;
+  grid-row: 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-self: center;
+  gap: 4px;
+  width: min(100%, 68px);
+  margin: 0;
+  padding-top: 18px;
+}
+
+.lane {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.bar {
+  position: relative;
+  align-self: end;
+  justify-self: center;
+  width: 86%;
+  border-radius: 4px 4px 0 0;
+}
+
+.value {
+  position: absolute;
+  inset-block-end: calc(100% + 4px);
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  color: var(--db-text);
+  line-height: 14px;
+  white-space: nowrap;
+}
+
+.metrics {
+  margin: auto 0 0;
+  color: var(--db-muted);
+}
+
+.metrics > div {
+  grid-template-columns: minmax(0, 1fr) max-content;
+  min-height: 25px;
+}
+
+.metrics > div + div {
+  border-top: 1px solid var(--db-border);
+}
+
+.metrics dd {
+  margin: 0;
+  color: var(--db-text);
+}

@@ -1,0 +1,21 @@
+{
+  "brand": "endurace.pro",
+  "domain": "endurace.pro",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Product Manager",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-23T14:34:48.869Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

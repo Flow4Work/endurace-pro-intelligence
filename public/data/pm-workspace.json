@@ -1,0 +1,2496 @@
+{
+  "briefing": {
+    "heading": {
+      "en": "Three ways to make race entry easier",
+      "ko": "대회 신청을 더 편하게"
+    },
+    "introduction": {
+      "en": "Reviews of race platforms highlight how hard it is to find an open spot, trust a listing, and know the refund rules before paying. These proposals address each of those problems.",
+      "ko": "대회를 신청할 때 열린 자리를 찾기 어렵고, 리스팅을 믿기 어렵고, 환불 규정을 미리 알기 어렵다는 의견이 있었습니다. 각 불편을 줄일 개선안을 제안합니다."
+    },
+    "question": {
+      "en": "What would you like to explore next?",
+      "ko": "어떤 점이 더 궁금하신가요?"
+    },
+    "followUps": [
+      {
+        "id": "priority",
+        "question": {
+          "en": "Which improvement should come first?",
+          "ko": "어떤 개선부터 시작할까요?"
+        },
+        "answer": {
+          "en": "Start with the daily agent check. Sold-out races reopen briefly without notice, so a Follow button and an agent that compares partner sites and press every day give runners the best chance to register. Verified status and refund terms then sit on the same race page.",
+          "ko": "매일 확인하는 Agent부터 제안합니다. 매진된 대회는 예고 없이 잠깐 열렸다 닫히므로, 팔로우와 함께 Agent가 매일 타사 사이트·언론사와 비교해 신청 기회를 잡게 합니다. 검증된 상태와 환불 규정은 같은 레이스 페이지에서 이어집니다."
+        },
+        "action": {
+          "proposalId": "entry-alert",
+          "label": {
+            "en": "Refine the reopen alert",
+            "ko": "재오픈 알림 구체화하기"
+          }
+        }
+      },
+      {
+        "id": "impact",
+        "question": {
+          "en": "How would we measure the impact?",
+          "ko": "개선 효과를 어떻게 볼까요?"
+        },
+        "answer": {
+          "en": "Compare before and after on three numbers: alerts that end in a registration, the share of live races with a checked status, and the share of race pages that show refund terms.",
+          "ko": "개선 전후로 세 가지를 비교합니다. 알림을 받고 신청까지 마친 비율, 상태가 확인된 대회의 비율, 환불 규정을 보여주는 레이스 페이지 비율입니다."
+        }
+      }
+    ]
+  },
+  "proposals": [
+    {
+      "id": "entry-alert",
+      "topic": {
+        "en": "Entry windows",
+        "ko": "접수 기회"
+      },
+      "title": {
+        "en": "Agent checks reopened spots daily",
+        "ko": "Agent가 매일 재오픈 확인"
+      },
+      "problem": {
+        "en": "Sold-out races reopen in short, unannounced bursts, so runners refresh for weeks and still miss a spot.",
+        "ko": "매진된 대회는 예고 없이 잠깐씩 자리가 열려, 러너는 몇 주를 새로고침해도 자리를 놓칩니다."
+      },
+      "feature": {
+        "en": "An agent compares other entry sites and press daily, and alerts followers when a spot reopens.",
+        "ko": "Agent가 매일 타사 사이트·언론사와 비교해, 자리가 열리면 팔로워에게 알립니다."
+      },
+      "how": [
+        {
+          "en": "Follow a race that is sold out.",
+          "ko": "매진된 대회를 팔로우하게 합니다."
+        },
+        {
+          "en": "Every day the agent compares partner entry sites and press.",
+          "ko": "매일 타사 신청 사이트와 언론 보도를 비교합니다."
+        },
+        {
+          "en": "Send one push and email the moment a spot is confirmed open.",
+          "ko": "자리가 열린 것으로 확인되면 앱 알림과 메일을 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Follow a race → Daily agent check → Alert → Register",
+        "ko": "대회 팔로우 → Agent 매일 확인 → 알림 → 신청"
+      },
+      "success": {
+        "en": "Alerts that lead to registration",
+        "ko": "알림 후 신청 전환율"
+      },
+      "validation": {
+        "en": "Sold-out A/B · 3 weeks",
+        "ko": "매진 대회 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-entry-alert",
+        "en": "Ship daily agent checks for reopened spots",
+        "ko": "Agent 재오픈 확인·알림 출시",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 22,
+        "stepsEn": [
+          "Add a Follow button and watch list to sold-out race pages.",
+          "Build the daily agent check across partner sites and press."
+        ],
+        "stepsKo": [
+          "매진된 레이스 페이지에 팔로우 버튼과 관심 목록을 추가합니다.",
+          "타사 신청 사이트·언론사를 매일 확인하는 Agent를 만듭니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Sold-out events reopen in short bursts that are never announced, so runners refresh for weeks",
+            "ko": "매진된 대회가 공지 없이 잠깐씩 풀려나 하루에도 몇 번씩 새로고침해야 한다"
+          },
+          "source": "Reddit · r/hyrox",
+          "url": "https://www.reddit.com/r/hyrox/comments/1w2fyrk/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "A whole quarter's races sold out by 7pm on registration day; last year they did not",
+            "ko": "등록 당일 오후 7시에 분기 전체 대회가 매진됐다. 작년에는 그러지 않았다"
+          },
+          "source": "Reddit · r/RunNYC",
+          "url": "https://www.reddit.com/r/RunNYC/comments/1x67608/all_q1_nyrr_races_are_sold_out_as_of_700pm/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "General registration sold out within 3 hours while the course maps were still unpublished",
+            "ko": "코스 지도도 없는 상태에서 일반등록이 3시간 만에 매진됐다"
+          },
+          "source": "Reddit · r/triathlon",
+          "url": "https://www.reddit.com/r/triathlon/comments/1xj2vl4/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "You find a great event only after entries closed, early-bird pricing ended or it sold out",
+            "ko": "좋은 대회를 발견했을 땐 이미 접수 마감·얼리버드 종료·매진 후다"
+          },
+          "source": "Reddit · r/ausbike",
+          "url": "https://www.reddit.com/r/ausbike/comments/1yp6x8n/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Daily agent check for reopenings",
+          "ko": "Agent 재오픈 확인"
+        },
+        "problem": {
+          "en": "Sold-out races reopen briefly and without notice.",
+          "ko": "매진 대회는 예고 없이 잠깐 열렸다 닫힙니다."
+        },
+        "opportunity": {
+          "en": "Agent compares other sites and press daily for reopenings.",
+          "ko": "Agent가 매일 타사 사이트·언론사와 비교해 재오픈을 확인합니다."
+        },
+        "detail": {
+          "en": "On Reddit, runners said sold-out races reopen briefly without notice. With a daily agent check of sites and press, they can register the moment a spot opens.",
+          "ko": "레딧에서 매진된 대회 자리가 예고 없이 열렸다 닫힌다는 글이 올라왔습니다. 이에 따라, Agent가 매일 타사·언론사와 비교하는 해결책을 통해 재오픈을 놓치지 않고 신청할 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "When should the alert go out?",
+            "ko": "언제 알림을 보낼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "The moment a spot is confirmed",
+                "ko": "자리가 확인된 즉시"
+              },
+              "body": {
+                "en": "Send one push and email as soon as the agent confirms a reopening.",
+                "ko": "Agent가 재오픈을 확인하는 즉시 알림을 보냅니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Once a day, in one digest",
+                "ko": "하루 한 번 요약"
+              },
+              "body": {
+                "en": "Send one daily note listing the races that opened.",
+                "ko": "열린 대회를 하루 한 번 모아 보냅니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Before the usual reopen window",
+                "ko": "평소 재오픈 시간대 이전"
+              },
+              "body": {
+                "en": "Warn just before a race usually reopens.",
+                "ko": "대회가 평소 다시 열리는 시간 직전에 미리 알립니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who gets the alert first?",
+            "ko": "누구에게 먼저 보낼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Runners who follow the race",
+                "ko": "대회를 팔로우한 러너"
+              },
+              "body": {
+                "en": "People who tapped Follow on a sold-out race.",
+                "ko": "매진된 대회에서 팔로우를 누른 사람입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Runners on the waitlist",
+                "ko": "대기 명단에 오른 러너"
+              },
+              "body": {
+                "en": "Everyone who joined the race waitlist.",
+                "ko": "대회 대기 명단에 이름을 올린 사람입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "First-time entrants",
+                "ko": "첫 참가자"
+              },
+              "body": {
+                "en": "People who have not entered this race before.",
+                "ko": "이 대회에 처음 신청하는 사람입니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Alert → registration rate",
+                "ko": "알림 → 신청 전환율"
+              },
+              "body": {
+                "en": "Share of alerts that end in a completed registration.",
+                "ko": "알림을 받고 신청까지 마친 비율입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Time to register",
+                "ko": "신청까지 걸린 시간"
+              },
+              "body": {
+                "en": "Minutes from a spot opening to a sign-up.",
+                "ko": "자리가 열린 뒤 신청까지 걸린 시간입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "False alerts",
+                "ko": "잘못된 알림"
+              },
+              "body": {
+                "en": "Alerts sent for spots that were already gone.",
+                "ko": "이미 사라진 자리에 대해 보낸 알림입니다."
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-entry-alert.svg",
+      "competitors": [
+        {
+          "name": "Find a Race",
+          "domain": "findarace.com",
+          "logo": ""
+        },
+        {
+          "name": "Let’s Do This",
+          "domain": "letsdothis.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Alert only on a real reopening",
+            "ko": "실제 재오픈만 알림"
+          },
+          "sub": {
+            "en": "what the agent finds",
+            "ko": "확인 결과"
+          },
+          "activity": {
+            "en": "Every day an agent compares partner sites and press, and tells followers the moment a spot reopens.",
+            "ko": "매일 타사 사이트·언론사와 비교하고, 자리가 열리면 팔로워에게 알립니다."
+          }
+        },
+        "children": [
+          {
+            "id": "agent-daily",
+            "name": {
+              "en": "Agent compares sites and press",
+              "ko": "Agent가 타사·언론사 비교"
+            },
+            "activity": {
+              "en": "Checks partner entry sites, the organiser page and press every day, then updates the race status.",
+              "ko": "매일 타사 신청 사이트·주최자 페이지·언론 보도를 비교해 대회 상태를 업데이트합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "spot-open",
+            "name": {
+              "en": "A spot just opened",
+              "ko": "자리가 열림"
+            },
+            "activity": {
+              "en": "Confirm it on the organiser page, then alert followers.",
+              "ko": "주최자 페이지에서 확인한 뒤 팔로워에게 알립니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Follow a sold-out race; an agent checks reopenings daily.",
+              "ko": "매진 대회를 팔로우하면 Agent가 매일 재오픈을 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Follow · daily check · alert",
+              "ko": "팔로우 · 매일 확인 · 알림"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Follow and agent check",
+              "ko": "팔로우·Agent 확인"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Follow button on sold-out races",
+                  "ko": "매진 대회에 팔로우 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Daily agent check of other sites and press",
+                  "ko": "매일 타사·언론사 확인 Agent"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Push and email alert",
+                  "ko": "앱 알림·메일 발송"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · waitlist per division",
+                  "ko": "나중 · 부문별 대기 명단"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many alerts end in a completed registration?",
+              "ko": "알림 중 신청까지 이어진 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Alerts that lead to registration",
+              "ko": "알림 후 신청 전환"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Alert → registration rate",
+              "ko": "알림 → 신청 전환율"
+            },
+            "cardDesc": {
+              "en": "Share of alerts that end in a sign-up.",
+              "ko": "알림을 받고 신청까지 마친 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Alerts that end in a registration",
+                  "ko": "알림 후 신청까지 간 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with runners who only browse",
+                  "ko": "그냥 둘러보는 러너와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · alerts for spots already gone",
+                  "ko": "가드레일 · 이미 사라진 자리 알림"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on sold-out races for three weeks.",
+              "ko": "매진된 대회에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Sold-out A/B · 3 weeks",
+              "ko": "매진 대회 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Sold-out A/B",
+              "ko": "매진 대회 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, sold-out races only.",
+              "ko": "3주, 매진된 대회만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add Follow to sold-out race pages",
+                  "ko": "매진 레이스 페이지에 팔로우 추가"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Instrument alerts and sign-ups",
+                  "ko": "알림·신청 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if the registration rate beats control",
+                  "ko": "신청 전환율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Alerts arrive after the spot is gone.",
+              "ko": "알림이 자리가 사라진 뒤에 도착할 수 있음."
+            },
+            "fix": {
+              "en": "Confirm the spot on the organiser page first.",
+              "ko": "보내기 전에 주최자 페이지에서 확인합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Organisers dislike automated checks.",
+              "ko": "주최자가 자동 확인을 불편해할 수 있음."
+            },
+            "fix": {
+              "en": "Read public pages once a day.",
+              "ko": "공개 페이지만 하루 한 번 읽습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 640,
+        "outcome": {
+          "en": "When a race is sold out, the runner follows it and an agent checks other sites and press daily; a push and an email arrive the moment a spot reopens.",
+          "ko": "대회가 매진돼 있으면 팔로우해 두고, Agent가 매일 타사 사이트·언론사와 비교해 자리가 열리는 순간 알림을 받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Follow a sold-out race",
+              "ko": "매진된 대회 팔로우"
+            },
+            "description": {
+              "en": "A race page shows Follow when every entry is closed. One tap puts the race on the runner’s watch list.",
+              "ko": "모든 접수가 닫힌 레이스 페이지에는 팔로우 버튼이 보입니다. 한 번 누르면 관심 목록에 담깁니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Agent checks other sites daily",
+              "ko": "Agent가 매일 타사·언론사 확인"
+            },
+            "description": {
+              "en": "Each day an agent compares the organiser page with partner entry sites and press. When a spot reopens, it records where and when it was confirmed.",
+              "ko": "매일 주최자 페이지를 타사 신청 사이트·언론 보도와 비교합니다. 자리가 열리면 어디서 언제 확인됐는지 기록합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Alert, then register",
+              "ko": "알림 후 신청"
+            },
+            "description": {
+              "en": "A push and an email show where the spot was confirmed. The runner opens the race and registers while the spot is open; if it is already gone, the race goes back to watching.",
+              "ko": "앱 알림과 메일에 어디서 확인했는지 적어 보냅니다. 러너는 자리가 열린 동안 신청하고, 이미 사라졌다면 다시 감시 상태로 돌아갑니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "race",
+            "type": "page",
+            "label": {
+              "en": "Sold-out race",
+              "ko": "매진된 대회"
+            },
+            "note": {
+              "en": "Follow button shows",
+              "ko": "팔로우 버튼 표시"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "automation",
+            "label": {
+              "en": "Agent checks daily",
+              "ko": "매일 Agent 확인"
+            },
+            "note": {
+              "en": "Sites · press",
+              "ko": "타사·언론사"
+            },
+            "x": 26,
+            "y": 135,
+            "w": 270,
+            "h": 66
+          },
+          {
+            "id": "q_open",
+            "type": "logic",
+            "label": {
+              "en": "Spot reopened?",
+              "ko": "자리 열렸나?"
+            },
+            "note": {
+              "en": "Agent confirms it",
+              "ko": "Agent가 확인"
+            },
+            "x": 55,
+            "y": 288,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "alert",
+            "type": "page",
+            "label": {
+              "en": "Alert sent",
+              "ko": "알림 발송"
+            },
+            "note": {
+              "en": "Push + email",
+              "ko": "앱 알림 + 메일"
+            },
+            "x": 352,
+            "y": 296,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "open",
+            "type": "action",
+            "label": {
+              "en": "Open the race",
+              "ko": "대회 열기"
+            },
+            "note": {
+              "en": "Register while it is open",
+              "ko": "열린 동안 신청"
+            },
+            "x": 376,
+            "y": 417,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_still",
+            "type": "logic",
+            "label": {
+              "en": "Still open?",
+              "ko": "아직 열려 있나?"
+            },
+            "note": {
+              "en": "Checked before paying",
+              "ko": "결제 전에 확인"
+            },
+            "x": 55,
+            "y": 396,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "registered",
+            "type": "page",
+            "label": {
+              "en": "Registered",
+              "ko": "신청 완료"
+            },
+            "note": {
+              "en": "Entry confirmed",
+              "ko": "참가 확정"
+            },
+            "x": 26,
+            "y": 546,
+            "w": 270,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "race",
+            "to": "check",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "check",
+            "to": "q_open",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_open",
+            "to": "alert",
+            "fs": "r",
+            "ts": "l",
+            "mark": "yes"
+          },
+          {
+            "from": "q_open",
+            "to": "check",
+            "fs": "l",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no",
+            "via": [
+              [
+                16,
+                330
+              ],
+              [
+                16,
+                168
+              ]
+            ]
+          },
+          {
+            "from": "alert",
+            "to": "open",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "open",
+            "to": "q_still",
+            "fs": "l",
+            "ts": "r"
+          },
+          {
+            "from": "q_still",
+            "to": "registered",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "q_still",
+            "to": "check",
+            "fs": "l",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no",
+            "via": [
+              [
+                16,
+                438
+              ],
+              [
+                16,
+                168
+              ]
+            ]
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Alerts that lead to a registration",
+            "ko": "알림 후 신청 전환율"
+          },
+          "activity": {
+            "en": "See how many alerts turn into a completed registration.",
+            "ko": "알림을 받고 신청까지 마친 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log follows and alerts",
+              "ko": "팔로우·알림 기록"
+            },
+            "activity": {
+              "en": "Record each follow, alert and sign-up.",
+              "ko": "팔로우·알림·신청을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split sold-out races into A/B for 3 weeks.",
+              "ko": "매진 대회를 A/B로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Alert digest in Slack",
+              "ko": "Slack 알림 요약"
+            },
+            "activity": {
+              "en": "Post the weekly alert results to Slack.",
+              "ko": "주간 알림 성과를 Slack으로 보냅니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Organiser reopen email",
+              "ko": "주최자 재오픈 메일"
+            },
+            "activity": {
+              "en": "Email organisers the reopen data each month.",
+              "ko": "매달 주최자에게 재오픈 데이터를 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly reopen review",
+              "ko": "월간 재오픈 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book the monthly review on Google Calendar.",
+              "ko": "월간 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "status-truth",
+      "topic": {
+        "en": "Listing trust",
+        "ko": "리스팅 신뢰"
+      },
+      "title": {
+        "en": "Show up-to-date prices and entries",
+        "ko": "가격·신청 상태 확인해서 보여주기"
+      },
+      "problem": {
+        "en": "Runners cannot tell from a listing whether a race is open, sold out or what it really costs.",
+        "ko": "리스팅만 봐서는 대회가 신청 가능한지, 매진인지, 실제로 얼마인지 알 수 없습니다."
+      },
+      "feature": {
+        "en": "Show a checked price, entry status and last-verified date on every race page.",
+        "ko": "모든 레이스 페이지에 확인된 가격·신청 상태·마지막 확인일을 표시합니다."
+      },
+      "how": [
+        {
+          "en": "Never show Free unless the price is an explicit 0.",
+          "ko": "가격이 명시적 0원일 때만 무료로 표시합니다."
+        },
+        {
+          "en": "Mark entry status as open, sold out, closed or unknown.",
+          "ko": "신청 상태를 모집 중·매진·마감·미확인으로 구분합니다."
+        },
+        {
+          "en": "Add a last verified date and hide stale rows.",
+          "ko": "마지막 확인일을 붙이고 오래된 정보는 숨깁니다."
+        }
+      ],
+      "flow": {
+        "en": "Pick a race → See status and price → Register",
+        "ko": "대회 선택 → 상태·가격 확인 → 신청"
+      },
+      "success": {
+        "en": "Listings with a verified status",
+        "ko": "검증된 상태를 가진 리스팅 비율"
+      },
+      "validation": {
+        "en": "Listing audit · 4 weeks",
+        "ko": "리스팅 점검 · 4주"
+      },
+      "planTask": {
+        "id": "pm-status-truth",
+        "en": "Ship verified price and entry status on race pages",
+        "ko": "레이스 페이지 검증 가격·신청 상태 출시",
+        "kind": "building",
+        "phase": 1,
+        "start": 14,
+        "end": 30,
+        "stepsEn": [
+          "Make price and status nullable and validated before render.",
+          "Show the last verified date and drop the 05:30 placeholder start."
+        ],
+        "stepsKo": [
+          "렌더 전에 가격·상태를 nullable로 검증합니다.",
+          "마지막 확인일을 표시하고 05:30 기본 시작 시각을 없앱니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "A booking fee is added at checkout on top of the advertised price",
+            "ko": "광고 가격에 더해 결제 단계에서 예약 수수료가 붙는다"
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6b15843525f9cc5c1f81fc67",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Listings keep last year's edition and closed registrations online",
+            "ko": "리스팅에 작년 대회가 그대로 남고 마감된 접수가 계속 걸려 있다"
+          },
+          "source": "Reddit · r/indianrunners",
+          "url": "https://www.reddit.com/r/indianrunners/comments/1wxj3e2/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "Prices rise sharply edition over edition while the event still sells out instantly",
+            "ko": "회차를 거듭할수록 가격이 크게 오르는데도 대회는 여전히 즉시 매진된다"
+          },
+          "source": "Reddit · r/hyrox",
+          "url": "https://www.reddit.com/r/hyrox/comments/1yhpgc9/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "The usual sites make it hard to find a race that is not sold out and say nothing about route or organisation quality",
+            "ko": "기존 사이트에선 매진 안 된 대회를 찾기 어렵고 코스·운영 품질 정보도 없다"
+          },
+          "source": "Reddit · r/UKRunners",
+          "url": "https://www.reddit.com/r/UKRunners/comments/1v6xv8b/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Show checked prices and status",
+          "ko": "최신 가격·신청 상태 보기"
+        },
+        "problem": {
+          "en": "Listings keep stale prices and closed entries online.",
+          "ko": "지난 가격과 마감된 신청이 그대로 남아 있습니다."
+        },
+        "opportunity": {
+          "en": "Show a checked price, status and last-verified date.",
+          "ko": "확인된 가격·상태·확인일을 함께 보여줍니다."
+        },
+        "detail": {
+          "en": "Users posted that closed races still look open and listed prices are out of date. With checked prices, entry status and dates, they can trust each listing.",
+          "ko": "유저들은 마감된 대회가 열린 것처럼 보이는 불편함을 겪고 있다고 게시했습니다. 이에 따라, 가격·신청 상태·확인 날짜를 함께 보여주는 해결책을 통해 믿고 신청할 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "Which status should a race page show?",
+            "ko": "레이스 페이지에 어떤 상태를 보여줄까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Open, sold out, closed, unknown",
+                "ko": "모집 중·매진·마감·미확인"
+              },
+              "body": {
+                "en": "Four plain states that are never left blank.",
+                "ko": "네 가지 상태로만 표시하고 비워 두지 않습니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Just open or closed",
+                "ko": "모집 중·마감 두 가지"
+              },
+              "body": {
+                "en": "Keep it to two states for v1.",
+                "ko": "v1에서는 두 가지 상태만 씁니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Add the last checked time",
+                "ko": "마지막 확인 시각도 표시"
+              },
+              "body": {
+                "en": "Show the date the status was checked.",
+                "ko": "상태를 확인한 날짜를 함께 적습니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does the status come from?",
+            "ko": "상태는 어디서 가져올까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Read the organiser entry page",
+                "ko": "주최자 신청 페이지 읽기"
+              },
+              "body": {
+                "en": "A daily check of the public entry page.",
+                "ko": "공개 신청 페이지를 매일 확인합니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Ask organisers to confirm",
+                "ko": "주최자에게 확인 요청"
+              },
+              "body": {
+                "en": "A one-tap confirm email each month.",
+                "ko": "매달 원탭 확인 메일을 보냅니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Use runner reports",
+                "ko": "러너 제보 반영"
+              },
+              "body": {
+                "en": "Let runners flag a wrong listing.",
+                "ko": "러너가 잘못된 리스팅을 신고하게 합니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Verified listing share",
+                "ko": "검증된 리스팅 비율"
+              },
+              "body": {
+                "en": "Share of live races with a checked status.",
+                "ko": "진행 중인 대회 중 상태가 확인된 비율입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Reported listing errors",
+                "ko": "리스팅 오류 신고 수"
+              },
+              "body": {
+                "en": "Wrong price or status reports per 1,000 views.",
+                "ko": "조회 1,000회당 가격·상태 오류 신고 수입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Outbound register clicks",
+                "ko": "외부 신청 클릭률"
+              },
+              "body": {
+                "en": "Register clicks per race page view.",
+                "ko": "레이스 페이지 조회당 신청 클릭 수입니다."
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-verified-price.svg",
+      "competitors": [
+        {
+          "name": "Ahotu",
+          "domain": "ahotu.com",
+          "logo": ""
+        },
+        {
+          "name": "Find a Race",
+          "domain": "findarace.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Checked price and status only",
+            "ko": "확인된 가격·상태만 표시"
+          },
+          "sub": {
+            "en": "what the page says today",
+            "ko": "오늘 페이지 내용"
+          },
+          "activity": {
+            "en": "An agent re-reads the organiser page daily and shows open, sold out, closed or unknown with the exact price.",
+            "ko": "Agent가 매일 주최자 페이지를 다시 읽어 모집 중·매진·마감·미확인과 가격을 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "open",
+            "name": {
+              "en": "Entry is open",
+              "ko": "신청 가능"
+            },
+            "activity": {
+              "en": "Show the organiser’s price and the date it was checked.",
+              "ko": "주최자가 적은 가격과 확인한 날짜를 보여줍니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "soldout",
+            "name": {
+              "en": "Entries are sold out",
+              "ko": "매진"
+            },
+            "activity": {
+              "en": "Say sold out and offer to watch for reopenings.",
+              "ko": "매진이라고 알리고 재오픈 알림을 제안합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "unknown",
+            "name": {
+              "en": "Status unknown",
+              "ko": "상태 미확인"
+            },
+            "activity": {
+              "en": "Hide the price, show the date and ask the organiser to confirm.",
+              "ko": "가격을 숨기고 확인일을 표시한 뒤 주최자에게 확인을 요청합니다."
+            },
+            "icon": "retry"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Every race page shows a checked price, status and date.",
+              "ko": "모든 레이스 페이지가 확인된 가격·상태·확인일을 보여줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Checked price and status",
+              "ko": "가격·상태 검증 표시"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Status field",
+              "ko": "상태 필드"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Never show Free without an explicit 0 price",
+                  "ko": "명시적 0원 없이는 무료 표시 안 함"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Open, sold out, closed or unknown",
+                  "ko": "모집 중·매진·마감·미확인"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Last verified date on every card",
+                  "ko": "모든 카드에 마지막 확인일"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · per-division availability",
+                  "ko": "나중 · 부문별 잔여 자리"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many live races carry a checked status?",
+              "ko": "진행 중인 대회 중 상태가 확인된 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Listings with a verified status",
+              "ko": "검증된 상태를 가진 리스팅"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Verified listing share",
+              "ko": "검증된 리스팅 비율"
+            },
+            "cardDesc": {
+              "en": "Share of live races with a checked status.",
+              "ko": "진행 중인 대회 중 상태가 확인된 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Live races with a checked status",
+                  "ko": "상태가 확인된 진행 중 대회"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with today’s unverified grid",
+                  "ko": "지금의 미검증 목록과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · listings with no status",
+                  "ko": "가드레일 · 상태 없는 리스팅 수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Audit new and returning listings for four weeks.",
+              "ko": "신규·기존 리스팅을 4주 동안 점검합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Listing audit · 4 weeks",
+              "ko": "리스팅 점검 · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Listing audit",
+              "ko": "리스팅 점검"
+            },
+            "cardDesc": {
+              "en": "Four weeks across all nine sports.",
+              "ko": "9개 종목 전체를 4주 동안."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Make price and status validated fields",
+                  "ko": "가격·상태를 검증 필드로 변경"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show status, price and date on cards",
+                  "ko": "카드에 상태·가격·확인일 표시"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if the verified share passes 70%",
+                  "ko": "검증 비율이 70%를 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Organisers do not update their entry page.",
+              "ko": "주최자가 신청 페이지를 갱신하지 않을 수 있음."
+            },
+            "fix": {
+              "en": "Show the last verified date and mark unknown.",
+              "ko": "마지막 확인일을 표시하고 미확인으로 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Checks add load to organiser sites.",
+              "ko": "확인이 주최자 사이트에 부하를 줄 수 있음."
+            },
+            "fix": {
+              "en": "Check each page once a day.",
+              "ko": "페이지당 하루 한 번만 확인합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 660,
+        "outcome": {
+          "en": "A runner sees whether a race is open, what it costs and when it was last checked before registering.",
+          "ko": "러너는 신청 전에 대회가 열려 있는지, 얼마인지, 언제 확인됐는지 알 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Read the organiser page daily",
+              "ko": "매일 주최자 페이지 읽기"
+            },
+            "description": {
+              "en": "Each day the app reads the public entry page and records the price and the entry state it shows.",
+              "ko": "매일 공개 신청 페이지를 읽어 적힌 가격과 신청 상태를 기록합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Stamp the status with its date",
+              "ko": "상태와 확인일 기록"
+            },
+            "description": {
+              "en": "The race page shows open, sold out, closed or unknown, the all-in price, and the date of the last check. Free shows only for an explicit 0 price.",
+              "ko": "레이스 페이지는 모집 중·매진·마감·미확인 상태, 총액, 마지막 확인일을 보여줍니다. 무료는 명시적 0원일 때만 표시합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Let the state set the next step",
+              "ko": "상태에 따라 다음 행동"
+            },
+            "description": {
+              "en": "Open keeps Register, sold out offers Follow, unknown hides the price and says unchecked. One tap on the organiser’s monthly email keeps the status verified.",
+              "ko": "모집 중은 신청 버튼, 매진은 팔로우, 미확인은 가격을 숨기고 미확인이라고 알립니다. 주최자가 매달 받은 메일에 한 번 답하면 상태가 계속 검증됩니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "race",
+            "type": "page",
+            "label": {
+              "en": "Race page",
+              "ko": "레이스 페이지"
+            },
+            "note": {
+              "en": "Price · status · last checked",
+              "ko": "가격·상태·마지막 확인일"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_state",
+            "type": "logic",
+            "label": {
+              "en": "Today’s status?",
+              "ko": "오늘의 상태?"
+            },
+            "note": {
+              "en": "From the daily check",
+              "ko": "매일 확인한 결과"
+            },
+            "x": 55,
+            "y": 128,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "check",
+            "type": "automation",
+            "label": {
+              "en": "Daily check",
+              "ko": "매일 확인"
+            },
+            "note": {
+              "en": "Reads organiser page",
+              "ko": "주최자 페이지 읽음"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "confirm",
+            "type": "action",
+            "label": {
+              "en": "Organiser confirms",
+              "ko": "주최자 확인"
+            },
+            "note": {
+              "en": "One tap on the monthly email",
+              "ko": "매달 메일에서 한 번 누름"
+            },
+            "x": 376,
+            "y": 127,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "open",
+            "type": "page",
+            "label": {
+              "en": "Open",
+              "ko": "모집 중"
+            },
+            "note": {
+              "en": "Register stays · all-in price",
+              "ko": "신청 버튼·총액 표시"
+            },
+            "x": 352,
+            "y": 246,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "soldout",
+            "type": "page",
+            "label": {
+              "en": "Sold out",
+              "ko": "매진"
+            },
+            "note": {
+              "en": "Follow offered",
+              "ko": "팔로우 제안"
+            },
+            "x": 352,
+            "y": 361,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "closed",
+            "type": "page",
+            "label": {
+              "en": "Closed",
+              "ko": "마감"
+            },
+            "note": {
+              "en": "Entry closed",
+              "ko": "접수 종료"
+            },
+            "x": 352,
+            "y": 476,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "unknown",
+            "type": "page",
+            "label": {
+              "en": "Unknown",
+              "ko": "미확인"
+            },
+            "note": {
+              "en": "Price hidden · marked unchecked",
+              "ko": "가격 숨김·미확인 표시"
+            },
+            "x": 352,
+            "y": 591,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "check",
+            "to": "race",
+            "fs": "l",
+            "ts": "r",
+            "tone": "sync"
+          },
+          {
+            "from": "race",
+            "to": "q_state",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "confirm",
+            "to": "check",
+            "fs": "t",
+            "ts": "b",
+            "tone": "sync"
+          },
+          {
+            "from": "q_state",
+            "to": "open",
+            "fs": "r",
+            "ts": "l"
+          },
+          {
+            "from": "q_state",
+            "to": "soldout",
+            "fs": "r",
+            "ts": "l"
+          },
+          {
+            "from": "q_state",
+            "to": "closed",
+            "fs": "r",
+            "ts": "l"
+          },
+          {
+            "from": "q_state",
+            "to": "unknown",
+            "fs": "r",
+            "ts": "l"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Listings with a verified status",
+            "ko": "검증된 상태를 가진 리스팅 비율"
+          },
+          "activity": {
+            "en": "See the share of live races whose price and status were checked.",
+            "ko": "진행 중인 대회 중 가격·상태가 확인된 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log status checks",
+              "ko": "상태 확인 기록"
+            },
+            "activity": {
+              "en": "Record each check result and date.",
+              "ko": "확인 결과와 날짜를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split new listings into A/B for 4 weeks.",
+              "ko": "신규 리스팅을 A/B로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Stale-listing Slack alert",
+              "ko": "오래된 리스팅 Slack 알림"
+            },
+            "activity": {
+              "en": "Send a Slack alert when a listing goes stale.",
+              "ko": "리스팅이 오래되면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Monthly organiser confirm email",
+              "ko": "월간 주최자 확인 메일"
+            },
+            "activity": {
+              "en": "Email organisers to confirm each race.",
+              "ko": "주최자에게 대회 확인을 메일로 요청합니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly listing review",
+              "ko": "월간 리스팅 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book the monthly review on Google Calendar.",
+              "ko": "월간 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "refund-rules",
+      "topic": {
+        "en": "Refunds",
+        "ko": "환불"
+      },
+      "title": {
+        "en": "Refund rules before you register",
+        "ko": "신청 전에 환불 규정 먼저 보기"
+      },
+      "problem": {
+        "en": "Runners learn the refund rules only after a race is postponed and their emails go unanswered.",
+        "ko": "환불 규정은 대회가 연기된 뒤에야 알게 되고, 보낸 메일도 답이 없습니다."
+      },
+      "feature": {
+        "en": "Ask for refund terms at listing and show them in three lines beside the price.",
+        "ko": "대회 등록 때 환불 규정을 받아 가격 옆에 세 줄로 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "Ask organisers for refund, transfer and medical terms at listing.",
+          "ko": "등록할 때 환불·양도·의료 규정을 함께 받습니다."
+        },
+        {
+          "en": "Show the terms in three lines above the Register button.",
+          "ko": "신청 버튼 위에 규정을 세 줄로 보여줍니다."
+        },
+        {
+          "en": "Mark a page that has no terms as not provided.",
+          "ko": "규정이 없는 페이지는 미제공으로 표시합니다."
+        }
+      ],
+      "flow": {
+        "en": "See terms → Compare races → Register",
+        "ko": "규정 확인 → 대회 비교 → 신청"
+      },
+      "success": {
+        "en": "Race pages with refund terms",
+        "ko": "환불 규정이 있는 레이스 페이지 비율"
+      },
+      "validation": {
+        "en": "Terms rollout · 4 weeks",
+        "ko": "규정 표시 출시 · 4주"
+      },
+      "planTask": {
+        "id": "pm-refund-rules",
+        "en": "Ship refund terms on race pages",
+        "ko": "레이스 페이지 환불 규정 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 20,
+        "end": 34,
+        "stepsEn": [
+          "Add refund, transfer and medical fields to the listing form.",
+          "Render three-line terms above the Register button."
+        ],
+        "stepsKo": [
+          "등록 폼에 환불·양도·의료 항목을 추가합니다.",
+          "신청 버튼 위에 세 줄 규정을 표시합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "A postponed race is not communicated and refund emails are ignored",
+            "ko": "연기된 대회는 공지되지 않고 환불 메일은 무시된다"
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6ab26b4a873d88643370b341",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Even with MRI-documented injury, a Flex refund keeps 50% of the fee",
+            "ko": "MRI로 확인된 부상이라도 Flex 환불은 요금의 50%를 떼어 간다"
+          },
+          "source": "Reddit · r/hyrox",
+          "url": "https://www.reddit.com/r/hyrox/comments/1wugm59/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "After 4 weeks in hospital from a car accident, only 25% of the fee is returned and deferral is refused",
+            "ko": "교통사고로 4주 입원해도 요금의 25%만 돌아오고 연기는 거절된다"
+          },
+          "source": "Reddit · r/triathlon",
+          "url": "https://www.reddit.com/r/triathlon/comments/1vvdil7/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "A cancelled race's refund depends on a Google form emailed months earlier",
+            "ko": "취소된 대회의 환불은 몇 달 전에 이메일로 온 구글 폼에 달려 있다"
+          },
+          "source": "Reddit · r/spartanrace",
+          "url": "https://www.reddit.com/r/spartanrace/comments/1vp4od2/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Refund rules before you pay",
+          "ko": "신청 전에 환불 규정 보기"
+        },
+        "problem": {
+          "en": "Refund terms are found only after something goes wrong.",
+          "ko": "환불 규정은 문제가 생긴 뒤에야 알게 됩니다."
+        },
+        "opportunity": {
+          "en": "Show three-line refund terms beside the price.",
+          "ko": "가격 옆에 세 줄 환불 규정을 보여줍니다."
+        },
+        "detail": {
+          "en": "Competitors have flagged unclear refund terms as a recent gap. With a three-line summary by the price, they can check the rules before paying.",
+          "ko": "경쟁사는 환불 규정을 결제 전에 알기 어렵다는 점을 최근 문제점으로 잡고 개선하고 있습니다. 이에 따라, 가격 옆 세 줄로 보여주는 해결책을 통해 결제 전에 확인할 수 있습니다."
+        }
+      },
+      "chain": [
+        {
+          "prompt": {
+            "en": "Which terms go on the race page?",
+            "ko": "레이스 페이지에 어떤 규정을 적을까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Refund, transfer and medical",
+                "ko": "환불·양도·의료 규정"
+              },
+              "body": {
+                "en": "Three lines, one for each case.",
+                "ko": "환불·양도·의료를 한 줄씩 적습니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Refund window only",
+                "ko": "환불 기간만"
+              },
+              "body": {
+                "en": "Just the deadline and the share refunded.",
+                "ko": "환불 마감일과 환불 비율만 적습니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Link to the organiser policy",
+                "ko": "주최자 약관 링크"
+              },
+              "body": {
+                "en": "Send runners to the full policy page.",
+                "ko": "전체 약관 페이지로 보냅니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What if an organiser leaves them blank?",
+            "ko": "주최자가 비워 두면 어떻게 할까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Say not provided, clearly",
+                "ko": "미제공이라고 분명히 표시"
+              },
+              "body": {
+                "en": "Show a plain label instead of nothing.",
+                "ko": "빈칸 대신 미제공 라벨을 보여줍니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Hide the race until filled",
+                "ko": "작성 전까지 비공개"
+              },
+              "body": {
+                "en": "Keep the race unpublished without terms.",
+                "ko": "규정이 없으면 대회를 게시하지 않습니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Ask once and remind",
+                "ko": "한 번 묻고 재안내"
+              },
+              "body": {
+                "en": "Prompt the organiser and remind next season.",
+                "ko": "주최자에게 묻고 다음 시즌에 다시 알립니다."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What should we measure?",
+            "ko": "어떤 지표로 개선 효과를 볼까요?"
+          },
+          "options": [
+            {
+              "title": {
+                "en": "Pages with refund terms",
+                "ko": "환불 규정이 있는 페이지 비율"
+              },
+              "body": {
+                "en": "Share of live race pages that show terms.",
+                "ko": "진행 중인 레이스 페이지 중 규정이 있는 비율입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Refund questions to support",
+                "ko": "환불 문의 감소"
+              },
+              "body": {
+                "en": "Refund emails per 1,000 registrations.",
+                "ko": "신청 1,000건당 환불 문의 수입니다."
+              }
+            },
+            {
+              "title": {
+                "en": "Register clicks on term pages",
+                "ko": "규정 페이지 신청 클릭"
+              },
+              "body": {
+                "en": "Register clicks on pages that show terms.",
+                "ko": "규정을 보여주는 페이지의 신청 클릭 수입니다."
+              }
+            }
+          ]
+        }
+      ],
+      "icon": "/brands/pm/icon-refund-terms.svg",
+      "competitors": [
+        {
+          "name": "Let’s Do This",
+          "domain": "letsdothis.com",
+          "logo": ""
+        },
+        {
+          "name": "RaceRaves",
+          "domain": "raceraves.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Refund terms before payment",
+            "ko": "결제 전에 환불 규정"
+          },
+          "sub": {
+            "en": "what the organiser answered",
+            "ko": "주최자가 입력한 답"
+          },
+          "activity": {
+            "en": "Ask for refund, transfer and medical terms at listing, then show them in three lines above Register.",
+            "ko": "등록할 때 환불·양도·의료 규정을 받아 신청 버튼 위에 세 줄로 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "terms",
+            "name": {
+              "en": "Terms in three lines",
+              "ko": "세 줄 환불 규정"
+            },
+            "activity": {
+              "en": "Refund, transfer and medical exceptions.",
+              "ko": "환불·양도·의료 예외를 적습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "blank",
+            "name": {
+              "en": "Terms not provided",
+              "ko": "규정 미제공"
+            },
+            "activity": {
+              "en": "Say so beside the price and ask the organiser once.",
+              "ko": "가격 옆에 적고 주최자에게 한 번 요청합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "notice",
+            "name": {
+              "en": "Race postponed or cancelled",
+              "ko": "연기·취소 시"
+            },
+            "activity": {
+              "en": "Send entrants one notice with the refund line from the terms.",
+              "ko": "규정에 적힌 환불 문구를 담아 참가자 모두에게 한 번 알립니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Refund, transfer and medical terms sit above the Register button.",
+              "ko": "환불·양도·의료 규정이 신청 버튼 위에 있습니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Three-line terms, always labelled",
+              "ko": "세 줄 규정, 항상 표시"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Terms block",
+              "ko": "규정 블록"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Refund, transfer and medical fields at listing",
+                  "ko": "등록 시 환불·양도·의료 항목"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Three lines above the Register button",
+                  "ko": "신청 버튼 위 세 줄 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Not provided label when blank",
+                  "ko": "비어 있으면 미제공 라벨"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · per-tier refunds",
+                  "ko": "나중 · 가격대별 환불"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "How many live race pages show refund terms?",
+              "ko": "진행 중인 레이스 페이지 중 환불 규정을 보여주는 비율을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Race pages with refund terms",
+              "ko": "환불 규정이 있는 레이스 페이지"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Pages with refund terms",
+              "ko": "환불 규정 페이지 비율"
+            },
+            "cardDesc": {
+              "en": "Share of live race pages that show terms.",
+              "ko": "진행 중인 페이지 중 규정을 보여주는 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Live race pages that show terms",
+                  "ko": "규정을 보여주는 진행 중 레이스 페이지"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with pages without terms",
+                  "ko": "규정 없는 페이지와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · pages left as not provided",
+                  "ko": "가드레일 · 미제공으로 남은 페이지"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Roll out terms on new listings for four weeks.",
+              "ko": "신규 리스팅에 4주 동안 규정을 붙여 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Terms rollout · 4 weeks",
+              "ko": "규정 표시 출시 · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Terms rollout",
+              "ko": "규정 표시 출시"
+            },
+            "cardDesc": {
+              "en": "Four weeks, new listings first.",
+              "ko": "4주, 신규 리스팅부터."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add the three fields to the listing form",
+                  "ko": "등록 폼에 세 항목 추가"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show terms and measure reads",
+                  "ko": "규정 표시·열람 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 60% of new listings show terms",
+                  "ko": "신규 리스팅 60%가 규정을 보여주면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Organisers leave the terms blank.",
+              "ko": "주최자가 규정을 비워 둘 수 있음."
+            },
+            "fix": {
+              "en": "A clear not provided label, never an empty box.",
+              "ko": "빈칸 대신 미제공 라벨을 분명히 표시합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Terms go stale after a policy change.",
+              "ko": "규정이 바뀐 뒤 낡을 수 있음."
+            },
+            "fix": {
+              "en": "Ask organisers to confirm terms each season.",
+              "ko": "매 시즌 규정 확인을 요청합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 760,
+        "height": 740,
+        "outcome": {
+          "en": "Before registering, a runner sees the refund, transfer and medical terms beside the price.",
+          "ko": "신청하기 전에 가격 옆에서 환불·양도·의료 규정을 볼 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Terms come with the listing",
+              "ko": "등록할 때 규정 받기"
+            },
+            "description": {
+              "en": "When an organiser lists a race, the form asks for refund, transfer and medical terms in three short lines.",
+              "ko": "주최자가 대회를 등록할 때 폼이 환불·양도·의료 규정을 세 줄로 묻습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Terms shown above Register",
+              "ko": "신청 버튼 위에 규정 표시"
+            },
+            "description": {
+              "en": "The race page prints the three lines above the Register button, so runners compare races on the same points. A listing without terms says not provided.",
+              "ko": "레이스 페이지는 신청 버튼 위에 세 줄을 표시해, 같은 항목으로 대회를 비교할 수 있습니다. 규정이 없는 리스팅은 미제공이라고 적습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "A change reaches every entrant",
+              "ko": "변경은 참가자 모두에게"
+            },
+            "description": {
+              "en": "When a race is postponed or cancelled, the page updates its status and every entrant gets one notice.",
+              "ko": "대회가 연기되거나 취소되면 페이지 상태가 바뀌고 참가자 모두에게 한 번 알립니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "form",
+            "type": "page",
+            "label": {
+              "en": "Listing form",
+              "ko": "등록 폼"
+            },
+            "note": {
+              "en": "Refund · transfer · medical",
+              "ko": "환불·양도·의료"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "fill",
+            "type": "action",
+            "label": {
+              "en": "Write three lines",
+              "ko": "세 줄로 입력"
+            },
+            "note": {
+              "en": "One line per term",
+              "ko": "항목마다 한 줄"
+            },
+            "x": 63,
+            "y": 101,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "q_terms",
+            "type": "logic",
+            "label": {
+              "en": "Three lines given?",
+              "ko": "세 줄 입력됐나?"
+            },
+            "note": {
+              "en": "Checked at listing",
+              "ko": "등록할 때 확인"
+            },
+            "x": 55,
+            "y": 194,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "none",
+            "type": "page",
+            "label": {
+              "en": "Not provided",
+              "ko": "미제공으로 표시"
+            },
+            "note": {
+              "en": "Labelled, never blank",
+              "ko": "빈칸 없이 표시"
+            },
+            "x": 352,
+            "y": 202,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "terms",
+            "type": "page",
+            "label": {
+              "en": "Terms above Register",
+              "ko": "신청 버튼 위 규정"
+            },
+            "note": {
+              "en": "Shown with the price",
+              "ko": "가격 옆에 표시"
+            },
+            "x": 26,
+            "y": 338,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "compare",
+            "type": "page",
+            "label": {
+              "en": "Compare races",
+              "ko": "대회 비교"
+            },
+            "note": {
+              "en": "Same three lines each",
+              "ko": "같은 세 줄로 비교"
+            },
+            "x": 26,
+            "y": 452,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "register",
+            "type": "action",
+            "label": {
+              "en": "Register",
+              "ko": "신청하기"
+            },
+            "note": {
+              "en": "After reading the terms",
+              "ko": "규정을 읽고 신청"
+            },
+            "x": 63,
+            "y": 559,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "notice",
+            "type": "page",
+            "label": {
+              "en": "One notice to entrants",
+              "ko": "참가자에게 한 번 알림"
+            },
+            "note": {
+              "en": "Page status updates too",
+              "ko": "페이지 상태도 함께 변경"
+            },
+            "x": 26,
+            "y": 666,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "watch",
+            "type": "automation",
+            "label": {
+              "en": "Watches race changes",
+              "ko": "대회 변경 감시"
+            },
+            "note": {
+              "en": "Postponed · cancelled",
+              "ko": "연기·취소"
+            },
+            "x": 352,
+            "y": 667,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "form",
+            "to": "fill",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "fill",
+            "to": "q_terms",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "q_terms",
+            "to": "terms",
+            "fs": "b",
+            "ts": "t",
+            "mark": "yes"
+          },
+          {
+            "from": "q_terms",
+            "to": "none",
+            "fs": "r",
+            "ts": "l",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "none",
+            "to": "compare",
+            "fs": "b",
+            "ts": "r"
+          },
+          {
+            "from": "terms",
+            "to": "compare",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "compare",
+            "to": "register",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "register",
+            "to": "notice",
+            "fs": "b",
+            "ts": "t"
+          },
+          {
+            "from": "watch",
+            "to": "notice",
+            "fs": "l",
+            "ts": "r",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Race pages with refund terms",
+            "ko": "환불 규정이 있는 레이스 페이지 비율"
+          },
+          "activity": {
+            "en": "See the share of live race pages that show refund terms.",
+            "ko": "진행 중인 레이스 페이지 중 환불 규정을 보여주는 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Log terms shown and reads",
+              "ko": "규정 표시·열람 기록"
+            },
+            "activity": {
+              "en": "Record each page that shows terms and how often it is read.",
+              "ko": "규정을 보여준 페이지와 열람 횟수를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "A/B test",
+              "ko": "A/B 비교"
+            },
+            "activity": {
+              "en": "Split new listings into A/B for 4 weeks.",
+              "ko": "신규 리스팅을 A/B로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Missing-terms Slack alert",
+              "ko": "규정 누락 Slack 알림"
+            },
+            "activity": {
+              "en": "Send a Slack alert when a new listing has no terms.",
+              "ko": "새 리스팅에 규정이 없으면 Slack으로 알립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Monthly organiser reminder",
+              "ko": "월간 주최자 재안내"
+            },
+            "activity": {
+              "en": "Email organisers to fill in refund terms.",
+              "ko": "환불 규정 작성을 주최자에게 메일로 요청합니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly terms review",
+              "ko": "월간 규정 리뷰 일정"
+            },
+            "activity": {
+              "en": "Book the monthly review on Google Calendar.",
+              "ko": "월간 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    }
+  ]
+}

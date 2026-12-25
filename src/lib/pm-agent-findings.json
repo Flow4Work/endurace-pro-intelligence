@@ -1,0 +1,221 @@
+{
+  "intro": {
+    "en": "Competitor reviews on Trustpilot show two problems our product opportunities do not cover yet.",
+    "ko": "트러스트파일럿의 경쟁사 리뷰를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are users still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "transfer-flex",
+      "letter": "A",
+      "title": {
+        "en": "Can’t pass on or postpone an entry",
+        "ko": "못 가게 돼도 표를 넘기거나 미룰 수 없음"
+      },
+      "summary": {
+        "en": "An entry is yours alone, and cannot be changed even weeks before race day.",
+        "ko": "참가권은 본인 것만 쓸 수 있고, 몇 주 전에도 바꿀 수 없습니다."
+      },
+      "quote": {
+        "en": "All I requested was a partial refund, and for our two boys to transfer their tickets to Phoenix. Denied, denied, denied.",
+        "ko": "부분 환불과 두 아들의 티켓을 피닉스 대회로 옮기게 해 달라고 했을 뿐인데, 전부 거절당했습니다."
+      },
+      "source": {
+        "name": "HYROX",
+        "where": "Trustpilot",
+        "date": "2026-12-05",
+        "url": "https://www.trustpilot.com/reviews/6b136442165cd44e34ff2cc2",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        }
+      },
+      "why": {
+        "en": "A runner who gets sick or moves cannot hand the entry to someone else or push it to another race. The spot stays empty and the money is gone, while another runner would take that place.",
+        "ko": "아프거나 이사를 가게 된 러너는 참가권을 다른 사람에게 넘기거나 다음 대회로 미룰 수 없습니다. 자리는 비어 있고 돈은 그대로 사라지지만, 그 자리를 원하는 러너는 따로 있습니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "entry-transfer",
+          "title": {
+            "en": "Transfer board: connect runners who can’t go with those who can",
+            "ko": "참가권 양도 보드: 못 가는 사람과 갈 사람 연결"
+          },
+          "rationale": {
+            "en": "Before the organiser’s deadline, a runner lists an entry on a transfer board. Runners who follow the race or are on its waitlist can claim it, and the name change applies only after the organiser approves.",
+            "ko": "못 가게 된 러너가 마감 전에 참가권을 양도 글로 올리면, 대회를 팔로우하거나 대기를 걸어 둔 러너가 받습니다. 이름 변경은 주최자가 승인한 뒤에만 적용합니다."
+          },
+          "hint": {
+            "ko": "양도 글에 올리면 갈 사람이 받아요. 주최자 승인 뒤 적용.",
+            "en": "List the entry, a runner claims it, the organiser approves."
+          },
+          "benchmark": [
+            {
+              "name": "RunSignup",
+              "text": {
+                "en": "Lets a participant gift a registration to someone else, or transfer it for a refund once the new runner registers, all self-serve.",
+                "ko": "참가자가 등록을 다른 사람에게 선물로 넘기거나, 새 참가자가 등록을 마치면 환불을 받는 양도를 직접 할 수 있습니다."
+              }
+            },
+            {
+              "name": "HYROX",
+              "text": {
+                "en": "Its paid Lite Flex add-on allows one name change or partner transfer until a day before the race, with no refunds.",
+                "ko": "유료 추가 옵션 Lite Flex를 사면 레이스 하루 전까지 이름 변경·파트너 양도를 한 번 할 수 있습니다(환불은 안 됩니다)."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "entry-defer",
+          "title": {
+            "en": "Move an entry to the next race",
+            "ko": "참가권을 다음 대회로 미루기"
+          },
+          "rationale": {
+            "en": "At listing, each organiser states whether entries can be deferred and until when. Before the deadline a runner picks a later race from the same organiser and moves the entry there, freeing the original spot.",
+            "ko": "대회 등록 때 미루기 가능 여부와 마감일을 받아 두고, 마감 전이면 러너가 같은 주최자의 나중 대회를 골라 참가권을 옮기게 합니다. 옮긴 자리에는 새 참가자가 들어옵니다."
+          },
+          "hint": {
+            "ko": "마감 전이면 같은 주최자의 나중 대회로 옮길 수 있어요.",
+            "en": "Before the deadline, move it to a later race by the same organiser."
+          },
+          "benchmark": [
+            {
+              "name": "RunSignup",
+              "text": {
+                "en": "Its deferral and postpone toolkit lets participants defer to next year’s run, transfer to another of the organiser’s events, or claim a refund from one pop-up.",
+                "ko": "주최자는 참가자가 내년 대회로 미루거나 다른 대회로 옮기게 할 수 있고, 취소·연기 팝업에서 미루기·양도·환불 같은 선택지를 참가자에게 보여줍니다."
+              }
+            },
+            {
+              "name": "DistantRace",
+              "text": {
+                "en": "Its schedule-change flow notifies participants by email or SMS and shows the old date, the new date and available transfer targets on the public page.",
+                "ko": "일정 변경 도구가 참가자에게 메일·문자로 알리고, 공개 페이지에 이전 날짜와 새 날짜, 옮길 수 있는 대회를 함께 보여줍니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organizer-reply",
+      "letter": "B",
+      "title": {
+        "en": "Organisers don’t answer questions before race day",
+        "ko": "주최자에게 물어도 답이 없는 문제"
+      },
+      "summary": {
+        "en": "Questions reach organisers late, or never come back.",
+        "ko": "물어보는 곳도, 답을 받을 때도 이미 대회가 지난 뒤입니다."
+      },
+      "quote": {
+        "en": "My event is in 2 days and the post is still pending. Emailed and got no response.",
+        "ko": "대회가 이틀 남았는데 게시물이 아직 대기 중입니다. 메일해도 답이 없고, 아무것도 승인해 주지 않습니다."
+      },
+      "source": {
+        "name": "FindARace",
+        "where": "Trustpilot",
+        "date": "2026-10-09",
+        "url": "https://www.trustpilot.com/reviews/6ac8509dc66d8a205a69956a",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        }
+      },
+      "why": {
+        "en": "Most race pages send runners to the organiser’s own site, so questions go straight to the organiser. When no answer comes, runners put off the question and the race.",
+        "ko": "대부분의 레이스 페이지는 신청을 주최자 사이트로 넘기기 때문에 질문도 주최자에게 직접 갑니다. 답이 없으면 러너는 물어보기를 포기하고 신청도 미룹니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "organizer-reply",
+          "title": {
+            "en": "Show how fast each organiser replies",
+            "ko": "주최자 응답 속도 먼저 보여주기"
+          },
+          "rationale": {
+            "en": "Each race page shows the organiser’s reply rate within 24 hours over the last 30 days and their median reply time. Questions go through one ask box with a 24-hour clock and a reminder.",
+            "ko": "레이스 페이지에 주최자가 최근 30일 동안 24시간 안에 답한 비율과 보통 답변 시간을 표시하고, 질문은 한 곳으로 보내 24시간 시계를 걸어 알립니다."
+          },
+          "hint": {
+            "ko": "답을 얼마나 빨리 주는 주최자인지 먼저 보여줘요.",
+            "en": "Show how fast each organiser answers before the runner asks."
+          },
+          "benchmark": [
+            {
+              "name": "Airbnb",
+              "text": {
+                "en": "Shows the host’s response rate (new messages answered within 24 hours over the last 30 days) and average response time on the listing, and gives hosts 24 hours to reply.",
+                "ko": "리스트 페이지에 호스트의 응답률(최근 30일, 24시간 안에 답한 비율)과 평균 응답 시간을 보여주고, 호스트는 24시간 안에 답해야 합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "race-faq",
+          "title": {
+            "en": "Answer common questions on the race page",
+            "ko": "자주 묻는 질문을 대회 페이지에 먼저 답하기"
+          },
+          "rationale": {
+            "en": "At listing, organisers answer eight standard questions. Questions runners actually asked are added to them, and the FAQ sits above the Register button. Only what is left goes to the organiser.",
+            "ko": "대회 등록 때 8개 표준 질문의 답을 함께 받고, 러너가 실제로 물은 질문을 더해 레이스 페이지 신청 버튼 위에 FAQ로 보여줍니다. 남은 질문만 주최자에게 갑니다."
+          },
+          "hint": {
+            "ko": "자주 묻는 질문은 대회 페이지에서 바로 답해요.",
+            "en": "Common questions are answered right on the race page."
+          },
+          "benchmark": [
+            {
+              "name": "Let’s Do This",
+              "text": {
+                "en": "Organisers add and edit FAQs on the event page for questions such as refund policy, age limits and chip timing.",
+                "ko": "주최자가 이벤트 페이지에 FAQ를 직접 추가·수정해 환불 규정·나이 제한·칩 기록 같은 질문에 미리 답해 둡니다."
+              }
+            },
+            {
+              "name": "FindARace",
+              "text": {
+                "en": "Its December 2026 organiser guide names FAQs as the way to answer questions before they block a booking, and lets organisers edit them on the event page.",
+                "ko": "2026년 12월 주최자 가이드에서 질문이 예약을 막기 전에 FAQ로 먼저 답하라고 권하며, 주최자가 이벤트 페이지에서 FAQ를 직접 고칠 수 있게 했습니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  }
+}

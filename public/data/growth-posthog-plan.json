@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://wellfound.com/jobs/5373909-product-manager",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "race_search",
+      "Athlete submits a query in the header search or the listing search bar",
+      "client",
+      "query,result_count,city,locale"
+    ],
+    [
+      "filter_applied",
+      "Athlete changes discipline, distance, date, city or organizer filter on the listing",
+      "client",
+      "filter_type,filter_value,active_filters,result_count"
+    ],
+    [
+      "race_page_view",
+      "A race detail page is rendered for a visitor",
+      "server",
+      "race_id,discipline,country,city,has_registration_link,price_status"
+    ],
+    [
+      "division_selected",
+      "Athlete selects a division inside the registration card",
+      "client",
+      "race_id,division_id,division_index,category_count,is_recommended"
+    ],
+    [
+      "register_click",
+      "Athlete clicks Register, Choose your race or Go to Event Website on the race page",
+      "client",
+      "race_id,placement,division_id,has_registration_link"
+    ],
+    [
+      "outbound_redirect",
+      "Visitor is redirected from endurace.pro to the organizer registration URL",
+      "server",
+      "race_id,destination_host,utm_content,status_code"
+    ],
+    [
+      "signup_started",
+      "Visitor opens the sign-up form from any call to action",
+      "client",
+      "trigger,locale,intent"
+    ],
+    [
+      "signup_completed",
+      "Account is created and the email is confirmed",
+      "server",
+      "role,trigger,city"
+    ],
+    [
+      "organizer_lead",
+      "Organizer opens or starts the free listing flow",
+      "client",
+      "source_page,plan,discipline"
+    ],
+    [
+      "event_submitted",
+      "Organizer submits a new event for review",
+      "server",
+      "discipline,country,registration_mode,field_count"
+    ],
+    [
+      "event_approved",
+      "An editor approves a submitted listing",
+      "server",
+      "review_hours,changed_fields,discipline"
+    ],
+    [
+      "race_saved",
+      "Logged-in athlete saves a race to their list",
+      "client",
+      "race_id,source"
+    ]
+  ]
+}

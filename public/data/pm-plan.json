@@ -1,0 +1,494 @@
+{
+  "checkedAt": "2026-12-23",
+  "northStar": {
+    "metric": "Race-detail → registration outbound click-through rate: register_click / race_page_view on race pages that carry a verified registration link.",
+    "metricKo": "대회 상세 → 신청(외부 이동) 클릭률: 검증된 신청 링크가 있는 대회 페이지의 register_click ÷ race_page_view.",
+    "baseline": null,
+    "target": 12,
+    "note": "Every race page on endurace.pro either hands the athlete to the organiser's own registration page (the HYROX Incheon page says \"You'll register on the organiser's site — we don't process payment for this event\") or to its own checkout, so the click-through is the one number that captures both sides: it is the value an organizer can see in their console (page views and Register clicks) and the click that makes a listing worth 5.99% per paid entry. It is not a traffic metric, and rivals like World's Marathons and Find a Race compete on the same calendar-to-entry path, so it is comparable. No public baseline exists; set the baseline from 30 days of PostHog data in week 2 and treat 12% as the proposed 90-day target."
+  },
+  "discoveryFindings": [
+    {
+      "id": "F1",
+      "finding": "The race page is a click-out by design: the primary action hands the athlete to the organiser's own site, so the outbound redirect is the conversion moment.",
+      "findingKo": "대회 페이지는 외부로 보내는 구조입니다. 핵심 버튼이 선수를 주최사 사이트로 넘기므로, 외부 리다이렉트가 곧 전환 지점입니다.",
+      "evidence": "On the BYD HYROX Incheon page the registration card reads \"Go to Event Website ↗ / Choose your race → — You'll register on the organiser's site — we don't process payment for this event\" and links to korea.hyrox.com with utm_source=endurace_pro&utm_medium=referral&utm_content=register_sidebar.",
+      "implication": "Instrument the click and the redirect separately (placement, division, destination host) and treat them as the product's primary funnel; the same events are what the organizer console reports as Register clicks.",
+      "implicationKo": "클릭과 리다이렉트를 따로 계측해(노출 위치, 부문, 도착 호스트) 제품의 1차 퍼널로 삼아야 합니다. 주최사 콘솔이 보여 주는 Register 클릭과 같은 이벤트입니다.",
+      "sourceUrl": "https://endurace.pro/events/south-korea/incheon/hybrid/byd-hyrox-incheon-2027"
+    },
+    {
+      "id": "F2",
+      "finding": "Big multi-division events ask the athlete to pick from 43 divisions across 3 categories before they can register.",
+      "findingKo": "대규모 멀티 부문 대회는 신청 전에 3개 카테고리 43개 부문 중 하나를 고르게 합니다.",
+      "evidence": "The HYROX Incheon page header says \"Pick your race. 43 races in 3 categories. Select one to see it in your registration card.\" and the Singles | 싱글 group alone lists 20 divisions (HYROX Men – Thursday, HYROX Adaptive Women, HYROX PRO Men …), each with its own rules paragraph and ₩215,360 price.",
+      "implication": "Define a default or guided choice (first-timer, experienced, adaptive) and a short comparison, then measure division_selected and register_click per category.",
+      "implicationKo": "첫 도전/숙련/어댑티브 같은 기본값 또는 안내 선택지와 짧은 비교를 정의하고, 카테고리별 division_selected와 register_click을 측정해야 합니다.",
+      "sourceUrl": "https://endurace.pro/events/south-korea/incheon/hybrid/byd-hyrox-incheon-2027"
+    },
+    {
+      "id": "F3",
+      "finding": "The distance filter did not change the server-rendered results: adding distance=half to the Triathlon listing still returned the full 237 races with \"Any distance\" shown.",
+      "findingKo": "거리 필터가 서버 결과에 반영되지 않았습니다. 트라이애슬론 목록에 distance=half를 붙여도 \"Any distance\" 표시와 함께 237개 전체가 그대로 나왔습니다.",
+      "evidence": "GET /events?discipline=triathlon&distance=half rendered \"237 races · Sport: Triathlon\" with the filter chip reading \"Any distance\" and the same first cards (Pottstown Polar Run, Tri-Now 70.3 Training Programs) as /events?discipline=triathlon.",
+      "implication": "Make filter state live in the URL and apply it server-side so filtered views can be shared, bookmarked and indexed; measure filter_applied and the race_page_view rate of filtered sessions.",
+      "implicationKo": "필터 상태를 URL에 담아 서버에서 적용해 공유·북마크·색인이 되게 해야 합니다. filter_applied와 필터 세션의 race_page_view 비율을 측정합니다.",
+      "sourceUrl": "https://endurace.pro/events?discipline=triathlon&distance=half"
+    },
+    {
+      "id": "F4",
+      "finding": "The index mixes non-races and mis-tagged events: the Triathlon listing opens with a road run and a $445 training programme.",
+      "findingKo": "목록에 대회가 아닌 항목과 잘못 분류된 이벤트가 섞여 있습니다. 트라이애슬론 목록 첫 항목이 로드 러닝 대회와 445달러짜리 훈련 프로그램입니다.",
+      "evidence": "/events?discipline=triathlon cards 1 and 2: \"Pottstown Polar Run — Running-style road race, Manatawny Athletic Club, $30\" and \"Tri-Now 70.3 Training Programs — Tri-Now, Dallas, $445\"; the HYROX Incheon page also lists \"Sold Out\" events with a price of \"Free\" (IRONMAN 70.3 Goseong).",
+      "implication": "Add an event-type field (race vs training programme vs camp), a QA sample for discipline tags, and status logic for sold-out/price-unknown before growing supply.",
+      "implicationKo": "대회/훈련 프로그램/캠프를 가르는 유형 필드, 종목 태그 QA 표본, 매진·가격미정 상태 로직을 공급 확대 전에 넣어야 합니다.",
+      "sourceUrl": "https://endurace.pro/events?discipline=triathlon"
+    },
+    {
+      "id": "F5",
+      "finding": "Every listing card on the first page showed the same 5:30 am start time, including US races in December.",
+      "findingKo": "첫 페이지 30개 카드 모두 시작 시간이 5:30 am으로 같았습니다. 12월의 미국 대회도 마찬가지였습니다.",
+      "evidence": "30 of 30 cards on /events and 30 of 30 on /events?loc=Seoul&nearby=1 render \"· 5:30 am\" (e.g. \"Frosty 5K and Jingle Bell Mile — Thu, 24 Dec · 5:30 am\", Blacksburg, USA).",
+      "implication": "Show a start time only when the organizer supplied it and add a data-quality check; fake precision on a decision-making page costs trust in the whole listing.",
+      "implicationKo": "주최사가 제공한 경우에만 시작 시간을 표시하고 데이터 품질 점검을 추가해야 합니다. 의사결정 페이지의 부정확한 정보는 목록 전체의 신뢰를 깎습니다.",
+      "sourceUrl": "https://endurace.pro/events"
+    },
+    {
+      "id": "F6",
+      "finding": "Location is inconsistent across discovery surfaces: the header said Seoul while /clubs defaulted to Incheon and showed an empty state, and the homepage \"Most popular races\" listed five races in India.",
+      "findingKo": "위치 기준이 화면마다 다릅니다. 헤더는 서울인데 /clubs는 인천으로 기본 설정돼 빈 화면을 보여줬고, 홈의 \"Most popular races\"는 인도 대회 5개를 나열했습니다.",
+      "evidence": "Homepage header \"Seoul\" but the popular list is Visakhapatnam, Warangal, New Delhi, Jammalamadugu and Port of Spain; /clubs (header Seoul) says \"Clubs around Incheon … Nothing in that sport near Incheon yet\"; /events?loc=Seoul&nearby=1 returns Incheon, Gunsan, Goseong then Osaka and Shanghai.",
+      "implication": "Pick one location model — one detected city shared by header, lists, trending and clubs — and label global trending as global; measure city sessions to race page view.",
+      "implicationKo": "헤더·목록·인기·클럽이 공유하는 단일 위치 모델을 정하고 글로벌 인기 목록은 글로벌이라고 표시해야 합니다. 도시 세션의 대회 페이지 조회를 측정합니다.",
+      "sourceUrl": "https://endurace.pro/clubs"
+    },
+    {
+      "id": "F7",
+      "finding": "Social proof is thin and the review counts contradict each other.",
+      "findingKo": "사회적 증거가 얇고 리뷰 수가 서로 모순됩니다.",
+      "evidence": "BYD HYROX Incheon shows \"2 Interested\" and \"No reviews yet · Write a review\"; the Ironman organizer page shows \"Reviews 199\" beside \"No organizer ratings yet\", and the organizer header reads \"IRONMAN | Races and Events in Florida City, United States\".",
+      "implication": "Unify one review/rating model across event and organizer pages, seed reviews from the after-race feedback email the organizer console already offers, and fix the organizer location field.",
+      "implicationKo": "대회·주최사 페이지의 리뷰/평점 모델을 하나로 통일하고, 주최사 콘솔의 레이스 후 피드백 메일로 리뷰를 채우며, 주최사 위치 필드를 고쳐야 합니다.",
+      "sourceUrl": "https://endurace.pro/organizers/ironman"
+    },
+    {
+      "id": "F8",
+      "finding": "Rivals expose more ways to narrow a huge calendar: World's Marathons puts continent, country and month in the header menu, Find a Race offers distance, \"This weekend\", \"Races near me\" and place shortcuts.",
+      "findingKo": "경쟁사는 거대한 캘린더를 좁히는 방법을 더 많이 노출합니다. World's Marathons는 대륙·국가·월을 헤더에, Find a Race는 거리·이번 주말·내 주변·지역 바로가기를 제공합니다.",
+      "evidence": "worldsmarathons.com header menu lists continents, 8 popular countries and 12 months plus \"Top Marathon Events\"; findarace.com search panel shows 5k/10k/Half/Marathon/Trail/Triathlon/Cycling, \"This weekend\", \"Races near me\" and popular-place links. endurace.pro offers only discipline chips plus Organizer, Any distance, All dates, and a 30-card \"Load more\" on 4,642 races. Ahotu and Let's Do This returned Cloudflare challenge pages and could not be inspected.",
+      "implication": "Specify date-window and nearby shortcuts (this weekend, next 30 days, within 50 km) as first-class filters and a sort control before adding supply; instrument zero-result and load-more depth.",
+      "implicationKo": "공급 확대보다 주말·30일 이내·50km 이내 같은 날짜/거리 바로가기와 정렬을 1급 필터로 스펙에 넣어야 합니다. 제로 결과와 더보기 깊이를 계측합니다.",
+      "sourceUrl": "https://findarace.com/"
+    },
+    {
+      "id": "F9",
+      "finding": "Organizer onboarding is a three-step flow with an unnamed human review gate before a listing goes live.",
+      "findingKo": "주최사 온보딩은 3단계이고, 공개 전에 기간이 안내되지 않은 사람 검토 단계가 있습니다.",
+      "evidence": "/free-event-listing: \"1 Create a free account … 2 Add your event … 3 We review, then it is live. Our team checks it. Once approved, your event page is public\"; the organizer then sees \"Page views for each event\" and \"Register clicks\".",
+      "implication": "Give the review a stated SLA and status visibility (submitted → in review → changes requested → live), and instrument organizer_lead, event_submitted and event_approved with review hours.",
+      "implicationKo": "검토에 안내된 처리 기한과 상태 표시(제출→검토→수정요청→공개)를 주고, organizer_lead·event_submitted·event_approved를 검토 소요 시간과 함께 계측해야 합니다.",
+      "sourceUrl": "https://endurace.pro/free-event-listing"
+    },
+    {
+      "id": "F10",
+      "finding": "The business model prices the click the product has to earn: free listing, then 5.99% per paid entry with a 70/30 payout split and ₹0 booking fee for athletes.",
+      "findingKo": "수익 모델이 제품이 만들어야 할 클릭에 값을 매깁니다. 무료 등록 후 유료 참가 건당 5.99%, 정산 70/30, 선수 예약 수수료 0원입니다.",
+      "evidence": "/for-organizers: \"Free — To list and manage\", \"5.99% — Per paid entry, all-inclusive\", \"70/30 — Payout split\", \"₹0 — Booking fee for athletes\", \"70% of what you earn is paid before your event. The remaining 30% follows 3 days after it.\"",
+      "implication": "Weight backlog items by whether they move register_click or organizer conversion to paid entry; an item that only adds page views is below the line.",
+      "implicationKo": "백로그 항목을 register_click 또는 주최사 유료 전환을 움직이는지로 가중해야 합니다. 조회수만 늘리는 항목은 우선순위 아래입니다.",
+      "sourceUrl": "https://endurace.pro/for-organizers"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "We believe a single recommended division with a plain-language chooser on multi-division race pages will lead to more athletes reaching the organiser registration page for first-time HYROX and triathlon entrants.",
+      "statementKo": "부문이 많은 대회 페이지에서 한 가지 추천 부문과 쉬운 설명의 선택 도우미를 제공하면, 하이록스·트라이애슬론 첫 도전 선수가 주최사 신청 페이지까지 더 많이 도달할 것입니다.",
+      "assumption": "Athletes abandon at the 43-division picker, not at the price or at the organiser site.",
+      "assumptionKo": "선수는 가격이나 주최사 사이트가 아니라 43개 부문 선택 단계에서 이탈합니다.",
+      "test": "Five moderated 5-second tests on the HYROX Incheon page, then a 50/50 split of new visitors for 14 days on the top 20 multi-division races.",
+      "testKo": "HYROX 인천 페이지에서 5초 테스트 5건을 진행한 뒤, 상위 멀티 부문 대회 20개에서 신규 방문자를 14일간 반반으로 나눠 시험합니다.",
+      "success": "register_click per race_page_view up 20% relative in the variant; outbound_redirect completion not lower.",
+      "successKo": "대회 페이지 조회 대비 register_click이 실험군에서 20% 상대 상승, outbound_redirect 완료율은 하락 없음.",
+      "priority": "P0"
+    },
+    {
+      "id": "H2",
+      "statement": "We believe making discipline, distance, date and city filter state live in the URL and applied server-side will lead to more filtered sessions opening a race page.",
+      "statementKo": "종목·거리·날짜·도시 필터 상태를 URL에 담아 서버에서 적용하면, 필터를 쓴 세션이 대회 페이지를 더 많이 열 것입니다.",
+      "assumption": "The distance filter currently does not narrow results (the page still returned all 237 triathlons with \"Any distance\"), so athletes who filter see the same list as everyone else.",
+      "assumptionKo": "현재 거리 필터는 결과를 좁히지 못합니다(트라이애슬론 237개 전체가 그대로, \"Any distance\" 표시). 필터를 쓴 선수도 같은 목록을 봅니다.",
+      "test": "Ship the filter in URL and server-side behind a flag, compare filter_applied → race_page_view for 14 days in PostHog cohorts.",
+      "testKo": "필터 URL·서버 반영을 플래그 뒤에 배포하고, PostHog 코호트로 14일간 filter_applied → race_page_view를 비교합니다.",
+      "success": "Filtered-session race_page_view rate up 15% relative; zero-result filter sessions under 10% of all filter_applied.",
+      "successKo": "필터 세션의 대회 페이지 조회율 15% 상대 상승, 제로 결과 필터 세션은 전체 filter_applied의 10% 미만.",
+      "priority": "P0"
+    },
+    {
+      "id": "H3",
+      "statement": "We believe hiding unknown start times and removing training programmes from race listings will lead to a higher click-through and fewer bounces on race pages for athletes deciding between nearby events.",
+      "statementKo": "시작 시간이 없는 대회는 시간을 감추고 훈련 프로그램을 대회 목록에서 빼면, 근처 대회를 비교하는 선수의 클릭률이 오르고 대회 페이지 이탈이 줄 것입니다.",
+      "assumption": "The uniform \"5:30 am\" on 30 of 30 cards and a $445 training programme at the top of the triathlon list are read as evidence the calendar is not curated.",
+      "assumptionKo": "30개 카드 전부의 \"5:30 am\"과 트라이애슬론 첫 항목의 445달러 훈련 프로그램은 캘린더가 정리되지 않았다는 신호로 읽힙니다.",
+      "test": "Hand-audit 200 race pages, apply the fix to half, compare bounce and register_click for 14 days.",
+      "testKo": "대회 페이지 200개를 직접 점검해 절반에만 수정을 적용하고 14일간 이탈률과 register_click을 비교합니다.",
+      "success": "Race-page bounce down 10% relative on cleaned pages; listing → race page CTR unchanged or better.",
+      "successKo": "정리한 페이지의 대회 페이지 이탈률 10% 상대 하락, 목록→대회 페이지 클릭률은 유지 이상.",
+      "priority": "P1"
+    },
+    {
+      "id": "H4",
+      "statement": "We believe one location model shared by header, trending and clubs will lead to more nearby sessions opening a race page in their own city.",
+      "statementKo": "헤더·인기 목록·클럽이 하나의 위치 기준을 공유하면, 내 주변 세션이 자기 도시 대회 페이지를 더 많이 열 것입니다.",
+      "assumption": "A Seoul visitor currently sees five races in India under \"Most popular races\" and an Incheon-only empty state on /clubs, so the page never looks like it knows where they are.",
+      "assumptionKo": "서울 방문자가 \"Most popular races\"에서 인도 대회 5개를, /clubs에서는 인천 한정 빈 화면을 보므로, 페이지가 내 위치를 안다고 느끼지 못합니다.",
+      "test": "Set the detected city from the header as the single default for 7 days on one city pair (Seoul and Bengaluru) and compare city-session race_page_view.",
+      "testKo": "헤더에서 감지한 도시를 단일 기본값으로 7일간 두고(서울·벵갈루루 두 쌍) 도시 세션의 race_page_view를 비교합니다.",
+      "success": "City-session race_page_view rate up 25% relative; homepage bounce down for returning visitors.",
+      "successKo": "도시 세션의 대회 페이지 조회율 25% 상대 상승, 재방문자 홈 이탈률 하락.",
+      "priority": "P1"
+    },
+    {
+      "id": "H5",
+      "statement": "We believe turning on the existing after-race feedback email for listed events will lead to populated reviews on race pages that today show \"No reviews yet\".",
+      "statementKo": "등록 대회에도 기존의 레이스 후 피드백 메일을 켜면, 지금 \"No reviews yet\"로 비어 있는 대회 페이지에 후기가 쌓일 것입니다.",
+      "assumption": "Organizers using endurace for registration already have this email in their console, and athletes will answer it for a major event like HYROX Incheon (currently 2 Interested, no reviews).",
+      "assumptionKo": "엔듀라스를 등록 도구로 쓰는 주최사는 이미 이 메일을 갖고 있고, 하이록스 인천(관심 2명, 후기 0개) 같은 대회에서도 선수가 응답할 것입니다.",
+      "test": "Pilot with 10 organizers over one event weekend; compare review counts and organizer page ratings with the same period before.",
+      "testKo": "대회 주말에 주최사 10곳과 시범 운영하고, 이전 같은 기간 대비 후기 수와 주최사 평점을 비교합니다.",
+      "success": "At least 1 published review on 5 of the 10 pilots within 30 days; organizer rating shown wherever a review count is shown.",
+      "successKo": "30일 내 시범 10곳 중 5곳에 후기 1건 이상 게시, 리뷰 수가 보이는 곳마다 주최사 평점도 함께 표시.",
+      "priority": "P1"
+    },
+    {
+      "id": "H6",
+      "statement": "We believe a stated review SLA with a visible status tracker in the organizer listing flow will lead to more submitted events going live.",
+      "statementKo": "주최사 등록 흐름에 안내된 검토 기한과 상태 추적을 넣으면, 제출된 대회가 더 많이 공개될 것입니다.",
+      "assumption": "Organizers drop off because \"We review, then it is live\" gives no time expectation or status.",
+      "assumptionKo": "\"We review, then it is live\"에는 기한도 상태도 없어 주최사가 이탈합니다.",
+      "test": "Add status states and a 48-hour SLA to the next 30 submissions; compare submit → approve rate with the previous 30.",
+      "testKo": "다음 제출 30건에 상태값과 48시간 기한을 적용하고, 이전 30건과 제출→승인율을 비교합니다.",
+      "success": "Submit → approve rate up 20% relative; median review time under 48 hours.",
+      "successKo": "제출→승인율 20% 상대 상승, 검토 소요 중앙값 48시간 미만.",
+      "priority": "P2"
+    }
+  ],
+  "userStories": [
+    {
+      "id": "US1",
+      "role": "athlete",
+      "story": "As an athlete, I want date, distance, price and registration status on the listing card so that I do not open races I cannot enter.",
+      "storyKo": "선수로서 입장할 수 없는 대회를 열어 보지 않도록, 목록 카드에서 날짜·거리·가격·신청 상태를 보고 싶습니다.",
+      "acceptance": "Card shows date, distance, price and one status chip (Registration open, Sold out, Coming soon); a sold-out card never shows a price of \"Free\"; unknown price reads \"Price to be announced\".",
+      "acceptanceKo": "카드에 날짜·거리·가격과 상태 칩 1개(신청 가능, 매진, 공개 예정)가 보인다; 매진 카드에 \"Free\" 가격이 표시되지 않는다; 가격 미정은 \"Price to be announced\"로 표시된다.",
+      "priority": "P0"
+    },
+    {
+      "id": "US2",
+      "role": "athlete",
+      "story": "As an athlete searching from Seoul, I want nearby races first so that I do not see a race 9,000 km away at the top of my list.",
+      "storyKo": "서울에서 찾는 선수로서 9,000km 떨어진 대회가 목록 맨 위에 오지 않도록, 내 주변 대회를 먼저 보고 싶습니다.",
+      "acceptance": "The city in the header is the city used by the list heading and count; nearby results are grouped before far results with a distance label; global trending is labelled as global.",
+      "acceptanceKo": "헤더의 도시가 목록 제목과 개수에 그대로 쓰인다; 가까운 결과가 거리 표시와 함께 먼 결과보다 먼저 묶인다; 글로벌 인기 목록은 글로벌이라고 표시된다.",
+      "priority": "P0"
+    },
+    {
+      "id": "US3",
+      "role": "athlete",
+      "story": "As a first-time HYROX athlete, I want one recommended division so that I can register without comparing 43 options.",
+      "storyKo": "하이록스를 처음 하는 선수로서 43개 부문을 비교하지 않고 신청할 수 있도록, 추천 부문 하나를 제안받고 싶습니다.",
+      "acceptance": "On races with more than 10 divisions the page shows one recommended division with a one-line reason; \"See all 43 divisions\" is one click away; the choice is logged as division_selected with the recommendation flag.",
+      "acceptanceKo": "부문이 10개를 넘는 대회 페이지는 한 줄 이유와 함께 추천 부문 1개를 보여준다; \"See all 43 divisions\"는 한 번에 열린다; 선택은 추천 여부와 함께 division_selected로 기록된다.",
+      "priority": "P0"
+    },
+    {
+      "id": "US4",
+      "role": "athlete",
+      "story": "As an athlete planning with my training group, I want my filter choice to survive a refresh and be shareable so that my friends land on the same list.",
+      "storyKo": "함께 훈련하는 동료와 계획하는 선수로서 새로고침해도 필터가 유지되고 공유되길 원해, 친구들이 같은 목록을 보게 하고 싶습니다.",
+      "acceptance": "Discipline, distance, date and city appear in the URL and are applied to the server-rendered count; reloading the URL keeps the filters; filtering to zero results offers the nearest date with races.",
+      "acceptanceKo": "종목·거리·날짜·도시가 URL에 담겨 서버가 렌더링한 개수에 반영된다; 새로고침해도 필터가 유지된다; 결과가 0이면 가장 가까운 대회 날짜를 제안한다.",
+      "priority": "P0"
+    },
+    {
+      "id": "US5",
+      "role": "athlete",
+      "story": "As a returning athlete, I want to save a race and get updates so that I do not miss an entry deadline or a price rise.",
+      "storyKo": "재방문 선수로서 신청 마감이나 가격 인상을 놓치지 않도록, 대회를 저장하고 소식을 받고 싶습니다.",
+      "acceptance": "Save works for logged-in athletes and prompts sign-up for guests; the saved list shows the next date or deadline; an update email is sent only when the organizer changes status or price.",
+      "acceptanceKo": "저장은 로그인 선수에게 동작하고 비로그인 방문자는 가입을 안내받는다; 저장 목록에 다음 날짜나 마감이 보인다; 안내 메일은 주최사가 상태나 가격을 바꿀 때만 발송된다.",
+      "priority": "P1"
+    },
+    {
+      "id": "US6",
+      "role": "athlete",
+      "story": "As an athlete who finished a race, I want to leave a review from the email I receive so that the next athlete can trust the listing.",
+      "storyKo": "대회를 마친 선수로서 다음 선수가 목록을 믿을 수 있도록, 받은 메일에서 후기를 남기고 싶습니다.",
+      "acceptance": "The after-race email links to a review form prefilled with the event; the review appears on the event page within one day of submission; the event page and organizer page show the same review count and rating.",
+      "acceptanceKo": "레이스 후 메일이 대회가 채워진 후기 양식으로 연결된다; 후기는 제출 후 하루 안에 대회 페이지에 보인다; 대회 페이지와 주최사 페이지의 후기 수와 평점이 같다.",
+      "priority": "P1"
+    },
+    {
+      "id": "US7",
+      "role": "organizer",
+      "story": "As an organizer with a free listing, I want to see page views and register clicks per event so that I know which channel to invest in.",
+      "storyKo": "무료 등록을 쓰는 주최사로서 어느 채널에 투자할지 알 수 있도록, 대회별 페이지 조회와 신청 클릭을 보고 싶습니다.",
+      "acceptance": "Each event row shows page views and register clicks for the last 30 days; a click opens the same event in the athlete view; numbers match the PostHog events by race_id.",
+      "acceptanceKo": "각 대회 행에 최근 30일 페이지 조회와 신청 클릭이 보인다; 클릭하면 선수 화면의 같은 대회가 열린다; 수치는 race_id 기준 PostHog 이벤트와 일치한다.",
+      "priority": "P1"
+    },
+    {
+      "id": "US8",
+      "role": "organizer",
+      "story": "As an organizer submitting my event, I want to know how long review takes and what stage I am in so that I can plan my launch.",
+      "storyKo": "대회를 제출한 주최사로서 출시 계획을 세울 수 있도록, 검토에 얼마나 걸리는지와 어느 단계인지 알고 싶습니다.",
+      "acceptance": "The flow states a review time and shows status (submitted, in review, changes requested, live) with the reviewer note; the organizer is emailed on each status change.",
+      "acceptanceKo": "흐름에 검토 소요 시간이 안내되고 상태(제출, 검토 중, 수정 요청, 공개)와 검토자 메모가 보인다; 상태가 바뀔 때마다 주최사에게 메일이 간다.",
+      "priority": "P2"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "B1",
+      "title": "Track register clicks and outbound redirects",
+      "titleKo": "신청 클릭·외부 이동 계측",
+      "reach": 10,
+      "impact": 8,
+      "confidence": 8,
+      "effort": 3,
+      "rice": 213.3,
+      "reason": "Every race page is a click-out, yet register_click and the redirect to the organiser site are not one tracked pair per placement, so no funnel or organizer report can be trusted until this exists.",
+      "reasonKo": "대회 페이지는 전부 외부로 나가는 구조인데 노출 위치별 register_click과 주최사 사이트 리다이렉트가 한 쌍으로 계측되지 않아, 이것 없이는 퍼널도 주최사 리포트도 신뢰할 수 없습니다."
+    },
+    {
+      "id": "B2",
+      "title": "Make filters live in the URL",
+      "titleKo": "필터를 URL에 반영",
+      "reach": 9,
+      "impact": 7,
+      "confidence": 8,
+      "effort": 4,
+      "rice": 126,
+      "reason": "The distance filter returned the same 237 triathlons with \"Any distance\" shown; shareable, server-applied filters are the base for every discovery experiment.",
+      "reasonKo": "거리 필터를 걸어도 \"Any distance\" 표시와 237개 전체가 그대로 나왔습니다. 공유 가능한 서버 적용 필터가 모든 탐색 실험의 기반입니다."
+    },
+    {
+      "id": "B3",
+      "title": "Hide unknown start times",
+      "titleKo": "미확인 시작 시간 숨기기",
+      "reach": 9,
+      "impact": 6,
+      "confidence": 7,
+      "effort": 3,
+      "rice": 126,
+      "reason": "30 of 30 visible cards showed 5:30 am, including US races in December; fake precision on a decision page is the cheapest trust win.",
+      "reasonKo": "보이는 카드 30개 전부가 5:30 am이었고 12월 미국 대회도 같았습니다. 의사결정 페이지의 부정확한 정보는 가장 값싼 신뢰 회복 지점입니다."
+    },
+    {
+      "id": "B4",
+      "title": "Default the division picker",
+      "titleKo": "부문 선택 기본값 제공",
+      "reach": 8,
+      "impact": 8,
+      "confidence": 7,
+      "effort": 4,
+      "rice": 112,
+      "reason": "HYROX Incheon makes a first-timer choose from 43 divisions in 3 categories before the register button; a recommended default targets the highest-intent drop.",
+      "reasonKo": "하이록스 인천은 신청 버튼 전에 43개 부문 중 하나를 고르게 합니다. 추천 기본값은 의도가 가장 높은 이탈 지점을 겨냥합니다."
+    },
+    {
+      "id": "B5",
+      "title": "Normalise sold-out and price status",
+      "titleKo": "매진·가격 상태 정리",
+      "reach": 9,
+      "impact": 5,
+      "confidence": 7,
+      "effort": 3,
+      "rice": 105,
+      "reason": "A sold-out IRONMAN 70.3 Goseong card shows \"Free\", which misleads and discounts every other price on the list.",
+      "reasonKo": "매진된 IRONMAN 70.3 고성 카드가 \"Free\"로 보여, 목록의 다른 모든 가격까지 의심하게 만듭니다."
+    },
+    {
+      "id": "B6",
+      "title": "Add weekend and date-window shortcuts",
+      "titleKo": "주말·기간 바로가기 추가",
+      "reach": 8,
+      "impact": 7,
+      "confidence": 6,
+      "effort": 4,
+      "rice": 84,
+      "reason": "Worlds Marathons and Find a Race both offer month, weekend and near-me shortcuts; endurace.pro only has discipline chips on 4,642 races.",
+      "reasonKo": "Worlds Marathons와 Find a Race는 월·주말·내 주변 바로가기를 제공하지만, 엔듀라스는 4,642개 대회에 종목 칩만 있습니다."
+    },
+    {
+      "id": "B7",
+      "title": "Separate races from training programmes",
+      "titleKo": "대회와 훈련 프로그램 분리",
+      "reach": 8,
+      "impact": 6,
+      "confidence": 6,
+      "effort": 4,
+      "rice": 72,
+      "reason": "The triathlon list opens with a training programme at $445; an event-type field plus tag QA protects discipline pages.",
+      "reasonKo": "트라이애슬론 목록 첫 항목이 445달러 훈련 프로그램입니다. 유형 필드와 태그 QA가 종목 페이지를 지킵니다."
+    },
+    {
+      "id": "B8",
+      "title": "Fix organizer rating and location",
+      "titleKo": "주최사 평점·위치 정리",
+      "reach": 6,
+      "impact": 5,
+      "confidence": 6,
+      "effort": 3,
+      "rice": 60,
+      "reason": "The Ironman page shows \"Reviews 199\" beside \"No organizer ratings yet\" and a Florida City location; two fields, one afternoon.",
+      "reasonKo": "Ironman 페이지는 \"Reviews 199\" 옆에 \"No organizer ratings yet\", 위치는 Florida City입니다. 필드 두 개짜리 작업입니다."
+    },
+    {
+      "id": "B9",
+      "title": "One location model for discovery",
+      "titleKo": "단일 위치 기준 적용",
+      "reach": 7,
+      "impact": 7,
+      "confidence": 5,
+      "effort": 5,
+      "rice": 49,
+      "reason": "Header says Seoul, /clubs says Incheon with an empty state, and trending is five races in India; only worth it once filters are server-side.",
+      "reasonKo": "헤더는 서울, /clubs는 인천 빈 화면, 인기는 인도 대회 5개입니다. 필터가 서버로 간 뒤에 할 가치가 있습니다."
+    },
+    {
+      "id": "B10",
+      "title": "State a review SLA with status",
+      "titleKo": "검토 기한·상태 안내",
+      "reach": 5,
+      "impact": 6,
+      "confidence": 6,
+      "effort": 4,
+      "rice": 45,
+      "reason": "Organizer step 3 says only \"We review, then it is live\" with no time or status, which costs submit-to-approve conversion.",
+      "reasonKo": "주최사 3단계는 \"We review, then it is live\"뿐이라 기한도 상태도 없어 제출→승인 전환을 잃고 있습니다."
+    },
+    {
+      "id": "B11",
+      "title": "Seed reviews from the feedback email",
+      "titleKo": "피드백 메일로 후기 채우기",
+      "reach": 6,
+      "impact": 6,
+      "confidence": 5,
+      "effort": 5,
+      "rice": 36,
+      "reason": "HYROX Incheon has 2 Interested and no reviews; the organizer console already has the after-race feedback email to borrow.",
+      "reasonKo": "하이록스 인천은 관심 2명에 후기 0개입니다. 주최사 콘솔에 이미 레이스 후 피드백 메일이 있습니다."
+    },
+    {
+      "id": "B12",
+      "title": "Save a race with updates",
+      "titleKo": "대회 저장·소식 알림",
+      "reach": 6,
+      "impact": 5,
+      "confidence": 5,
+      "effort": 6,
+      "rice": 25,
+      "reason": "Logged-in save and update emails need account work and organizer-triggered changes; valuable but above the line only after the funnel fix.",
+      "reasonKo": "로그인 저장과 소식 메일은 계정 작업과 주최사 변경 트리거가 필요합니다. 가치가 있으나 퍼널 수정 다음입니다."
+    }
+  ],
+  "journeys": [
+    {
+      "id": "J1",
+      "name": "Athlete: home to a race page",
+      "nameKo": "선수: 홈에서 대회 페이지까지",
+      "actor": "athlete",
+      "steps": [
+        "Land on the homepage with a detected city in the header.",
+        "Scan the popular races row or a discipline chip.",
+        "Open the full listing and narrow by organizer, distance or date.",
+        "Compare cards by date, distance, price and status.",
+        "Open a race page and read the date, venue and price.",
+        "Click Register or Choose your race.",
+        "Land on the organiser site in a new tab."
+      ],
+      "stepsKo": [
+        "헤더에 감지된 도시가 표시된 홈에 도착합니다.",
+        "인기 대회 줄이나 종목 칩을 훑습니다.",
+        "전체 목록을 열고 주최사·거리·날짜로 좁힙니다.",
+        "날짜·거리·가격·상태로 카드를 비교합니다.",
+        "대회 페이지를 열어 날짜·장소·가격을 읽습니다.",
+        "Register 또는 Choose your race를 누릅니다.",
+        "새 탭으로 주최사 사이트에 도착합니다."
+      ],
+      "dropoff": "At the homepage the five popular cards are all in India while the header says Seoul, and at the listing the distance filter does not change the 237 triathlons shown, so the list stops feeling like a shortlist.",
+      "dropoffKo": "홈에서 헤더는 서울인데 인기 카드 5개가 모두 인도이고, 목록에서는 거리 필터를 걸어도 트라이애슬론 237개가 그대로 나와 목록이 후보군처럼 느껴지지 않습니다."
+    },
+    {
+      "id": "J2",
+      "name": "Athlete: multi-division registration",
+      "nameKo": "선수: 멀티 부문 신청",
+      "actor": "athlete",
+      "steps": [
+        "Open BYD HYROX Incheon from the nearby list.",
+        "Read the header price \"From ₩161,519\".",
+        "See \"Pick your race. 43 races in 3 categories\".",
+        "Switch between Singles, Doubles and Relay cards.",
+        "Read division rules and prices per division.",
+        "Select a division and click the register button."
+      ],
+      "stepsKo": [
+        "주변 목록에서 BYD HYROX Incheon을 엽니다.",
+        "헤더의 \"From ₩161,519\" 가격을 봅니다.",
+        "\"Pick your race. 43 races in 3 categories\" 안내를 봅니다.",
+        "Singles·Doubles·Relay 카드를 오가며 봅니다.",
+        "부문별 규정과 가격을 읽습니다.",
+        "부문을 고르고 신청 버튼을 누릅니다."
+      ],
+      "dropoff": "At the division card: a first-timer cannot tell Singles from Relay or pick a start day, and the page never recommends one, so the click-out happens before any registration link is opened.",
+      "dropoffKo": "부문 카드에서 이탈합니다. 첫 도전 선수는 싱글과 릴레이를 구분하거나 출발 요일을 고르기 어렵고 추천도 없어, 신청 링크를 열기 전에 이탈합니다."
+    },
+    {
+      "id": "J3",
+      "name": "Organizer: free listing to live page",
+      "nameKo": "주최사: 무료 등록에서 공개까지",
+      "actor": "organizer",
+      "steps": [
+        "Arrive at the organizer page from the footer or header.",
+        "Create a free account and name the club or company.",
+        "Choose the option to take registrations on another platform.",
+        "Add name, date, venue, cover photo, description and registration link.",
+        "Submit for review with no stated time or status.",
+        "Wait for approval, then see page views and register clicks."
+      ],
+      "stepsKo": [
+        "푸터나 헤더에서 주최사 페이지에 도착합니다.",
+        "무료 계정을 만들고 클럽·회사 이름을 적습니다.",
+        "등록 방식으로 외부 플랫폼 사용을 고릅니다.",
+        "이름·날짜·장소·커버 사진·설명·신청 링크를 넣습니다.",
+        "기한도 상태도 없는 검토에 제출합니다.",
+        "승인 후 페이지 조회와 신청 클릭을 봅니다."
+      ],
+      "dropoff": "Between step 5 and step 6: \"We review, then it is live\" gives no time and no status, so an organizer cannot tell whether the listing is stuck.",
+      "dropoffKo": "5단계와 6단계 사이입니다. \"We review, then it is live\"에는 기한도 상태도 없어 주최사는 등록이 막힌 것인지 알 수 없습니다."
+    },
+    {
+      "id": "J4",
+      "name": "Athlete: finish, review, return",
+      "nameKo": "선수: 완주, 후기, 재방문",
+      "actor": "athlete",
+      "steps": [
+        "Register on the organiser site reached from endurace.pro.",
+        "Race day happens outside endurace.pro.",
+        "Organizer sends the after-race feedback email.",
+        "Athlete leaves a review that lands on the race page.",
+        "Next season the athlete searches again and sees the review."
+      ],
+      "stepsKo": [
+        "엔듀라스에서 넘어간 주최사 사이트에서 신청합니다.",
+        "레이스 당일은 엔듀라스 밖에서 일어납니다.",
+        "주최사가 레이스 후 피드백 메일을 보냅니다.",
+        "선수가 남긴 후기가 대회 페이지에 올라갑니다.",
+        "다음 시즌 다시 검색한 선수가 그 후기를 봅니다."
+      ],
+      "dropoff": "After step 2: nothing brings the athlete back. HYROX Incheon shows 2 Interested and no reviews, and the Ironman page shows 199 reviews beside \"No organizer ratings yet\", so the loop never closes.",
+      "dropoffKo": "2단계 이후입니다. 선수를 다시 부르는 장치가 없습니다. 하이록스 인천은 관심 2명에 후기 0개, Ironman 페이지는 199개 리뷰 옆에 \"No organizer ratings yet\"라 순환이 닫히지 않습니다."
+    }
+  ]
+}

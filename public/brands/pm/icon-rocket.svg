@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+ <defs>
+  <linearGradient id="rb" x1="20" y1="8" x2="44" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7cc0ff"/><stop offset=".45" stop-color="#287aff"/><stop offset="1" stop-color="#1554c0"/></linearGradient>
+  <linearGradient id="rr" x1="22" y1="4" x2="42" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff9f8f"/><stop offset="1" stop-color="#f04438"/></linearGradient>
+  <linearGradient id="ry" x1="24" y1="44" x2="40" y2="62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe37a"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+  <linearGradient id="rg" x1="28" y1="23" x2="36" y2="33" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8dd4ff"/><stop offset="1" stop-color="#2b78f0"/></linearGradient>
+  <filter id="rs" x="-30%" y="-25%" width="160%" height="165%"><feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#0f3b8c" flood-opacity=".25"/></filter>
+ </defs>
+ <g filter="url(#rs)">
+  <path d="M32 45 C24 50 24 59 32 61.5 C40 59 40 50 32 45 Z" fill="url(#ry)"/>
+  <path d="M32 50.5 C28.5 53.5 28.8 57.6 32 59 C35.2 57.6 35.5 53.5 32 50.5 Z" fill="#fff" opacity=".9"/>
+  <path d="M21.5 34 C15.2 37.2 12.6 43.6 14.4 49.2 C20 47.6 24.2 44.3 26.6 40.4 Z" fill="url(#rr)"/>
+  <path d="M42.5 34 C48.8 37.2 51.4 43.6 49.6 49.2 C44 47.6 39.8 44.3 37.4 40.4 Z" fill="url(#rr)"/>
+  <path d="M32 4.5 C23.8 10.6 19.6 23 21.2 42 C21.3 44 22.8 45.5 24.8 45.5 H39.2 C41.2 45.5 42.7 44 42.8 42 C44.4 23 40.2 10.6 32 4.5 Z" fill="url(#rb)"/>
+  <path d="M32 4.5 C27.6 8.3 24.7 12.8 23.2 17.6 H40.8 C39.3 12.8 36.4 8.3 32 4.5 Z" fill="url(#rr)"/>
+  <path d="M26.6 17.8 C24.3 23.4 23.5 30.5 24.2 38.8 C25.7 38.9 27 38.5 27.9 37.6 C27 30 27.6 23.6 29.8 18.2 Z" fill="#fff" opacity=".42"/>
+  <ellipse cx="26.3" cy="11.4" rx="1.6" ry="3.1" transform="rotate(-32 26.3 11.4)" fill="#fff" opacity=".55"/>
+  <circle cx="32" cy="28.5" r="7.4" fill="#fff"/>
+  <circle cx="32" cy="28.5" r="4.7" fill="url(#rg)"/>
+  <ellipse cx="30.2" cy="26.5" rx="1.5" ry="1.9" fill="#fff" opacity=".85"/>
+  <path d="M22.6 41.2 H41.4" stroke="#fff" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round"/>
+ </g>
+</svg>

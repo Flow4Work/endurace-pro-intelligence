@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-24",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://ads.google.com/aw/keywordplanner",
+  "readVia": "WordStream free keyword tool (Google Ads search volume), United States, read 2026-12-24",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "hero": {
+    "keyword": "5k near me",
+    "keywordKo": "내 주변 5K",
+    "volume": 90500,
+    "display": "90,500"
+  },
+  "rows": [
+    {
+      "keyword": "5k near me",
+      "keywordKo": "내 주변 5K",
+      "volume": 90500,
+      "display": "90,500"
+    },
+    {
+      "keyword": "marathon near me",
+      "keywordKo": "내 주변 마라톤",
+      "volume": 49500
+    },
+    {
+      "keyword": "half marathons near me",
+      "keywordKo": "내 주변 하프 마라톤",
+      "volume": 33100
+    },
+    {
+      "keyword": "10k near me",
+      "keywordKo": "내 주변 10K",
+      "volume": 18100
+    },
+    {
+      "keyword": "running events near me",
+      "keywordKo": "내 주변 러닝 대회",
+      "volume": 9900
+    },
+    {
+      "keyword": "triathlon near me",
+      "keywordKo": "내 주변 트라이애슬론",
+      "volume": 9900
+    },
+    {
+      "keyword": "trail races near me",
+      "keywordKo": "내 주변 트레일 레이스",
+      "volume": 2400
+    },
+    {
+      "keyword": "upcoming marathons near me",
+      "keywordKo": "다가오는 마라톤",
+      "volume": 720
+    },
+    {
+      "keyword": "trail running events",
+      "keywordKo": "트레일 러닝 대회",
+      "volume": 720
+    },
+    {
+      "keyword": "upcoming triathlons near me",
+      "keywordKo": "다가오는 트라이애슬론",
+      "volume": 110
+    }
+  ],
+  "note": "US monthly average searches from Google Keyword Planner (Google Ads) data. Race-discovery intent keywords only; no specific race names.",
+  "show": 7
+}

@@ -1,0 +1,980 @@
+{
+  "reviews": [],
+  "ratings": [],
+  "feedback": [],
+  "checkedAt": "2026-12-23",
+  "officialSources": [
+    {
+      "url": "https://endurace.pro/free-event-listing",
+      "type": "official website"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5373909-product-manager",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "st-318c6779d10d",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Partner got sick on race morning and there was no real option",
+      "titleI18n": [
+        "Partner got sick on race morning and there was no real option",
+        "대회 당일 아침 파트너가 아팠는데 선택지가 없었다"
+      ],
+      "summary": [
+        "There's no phone support and my email that morning went unanswered. I found a sub and went to the Help Desk early, and the only options were to have my sick partner start the race and then withdraw so I could finish solo, or buy two new tickets (about $450) on top of what I'd paid.",
+        "전화 지원은 없고 그날 아침 보낸 메일도 답이 없었다. 대타를 구해 헬프데스크에 일찍 갔더니 선택지는 아픈 파트너가 일단 출발한 뒤 기권해 내가 혼자 완주하는 것, 아니면 이미 낸 돈 위에 티켓 두 장(약 450달러)을 새로 사는 것뿐이었다."
+      ],
+      "text": "There's no phone support and my email that morning went unanswered. I found a sub and went to the Help Desk early, and the only options were to have my sick partner start the race and then withdraw so I could finish solo, or buy two new tickets (about $450) on top of what I'd paid.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1c549ef5f1f291df8b23e7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1c549ef5f1f291df8b23e7",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-d9e15ec0a6ec",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Service/support online is terrible",
+      "titleI18n": [
+        "Service/support online is terrible",
+        "온라인 서비스와 지원이 끔찍하다"
+      ],
+      "summary": [
+        "Service/support online is terrible. The brand is inspiring. It’s unfortunate the online help takes a while and most often is unhelpful. Also, no flexibility if you make a mistake on an order same day. Most athletic event companies are more helpful, friendly.",
+        "온라인 서비스와 지원이 끔찍하다. 브랜드는 영감을 주는데, 온라인 도움은 시간도 오래 걸리고 대개 도움이 안 된다. 같은 날 주문 실수를 해도 융통성이 없다. 다른 스포츠 이벤트 회사들은 더 친절하고 도움이 된다."
+      ],
+      "text": "Service/support online is terrible. The brand is inspiring. It’s unfortunate the online help takes a while and most often is unhelpful. Also, no flexibility if you make a mistake on an order same day. Most athletic event companies are more helpful, friendly.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b16e1f0abbb66dd4708bf10",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b16e1f0abbb66dd4708bf10",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-a9db593c2c8e",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Booking fee added",
+      "titleI18n": [
+        "Booking fee added",
+        "예약 수수료가 붙는다"
+      ],
+      "summary": [
+        "Booking fee added. Why isn't this included in the price. It doesn't make sense",
+        "예약 수수료가 붙는다. 왜 가격에 포함돼 있지 않은지 이해가 안 된다."
+      ],
+      "text": "Booking fee added. Why isn't this included in the price. It doesn't make sense",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b15843525f9cc5c1f81fc67",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b15843525f9cc5c1f81fc67",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-a750434774d5",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Singapore YoungStars - November 2026",
+      "titleI18n": [
+        "Singapore YoungStars - November 2026",
+        "싱가포르 YoungStars - 2026년 11월"
+      ],
+      "summary": [
+        "being advised by the helpdesk that they couldn't find records of my purchase (despite seeing the email and the required links) made it worse... Having to buy a second pair of tickets didn't help my mood... Being told no refunds possible even after their error at the helpdesk rounded it off.",
+        "이메일과 링크를 다 보여줬는데도 헬프데스크가 내 구매 기록을 찾지 못한다고 했다. 티켓을 한 번 더 사야 했고, 헬프데스크의 실수였는데도 환불은 불가능하다는 말로 끝났다."
+      ],
+      "text": "being advised by the helpdesk that they couldn't find records of my purchase (despite seeing the email and the required links) made it worse... Having to buy a second pair of tickets didn't help my mood... Being told no refunds possible even after their error at the helpdesk rounded it off.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b14d94baf08d8ea04108b1e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b14d94baf08d8ea04108b1e",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-a21981d45978",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My husband and I and our two boys have",
+      "titleI18n": [
+        "My husband and I and our two boys have",
+        "남편과 나, 그리고 두 아들"
+      ],
+      "summary": [
+        "All I requested is for me to have a partial refund, and our two boys to be able to transfer their tickets to Phoenix in February, where we live. Denied, denied, denied on all fronts.",
+        "내가 요청한 건 부분 환불, 그리고 두 아들이 우리가 사는 피닉스의 2월 대회로 티켓을 옮기게 해 달라는 것뿐이었다. 모든 면에서 거절, 거절, 거절이었다."
+      ],
+      "text": "All I requested is for me to have a partial refund, and our two boys to be able to transfer their tickets to Phoenix in February, where we live. Denied, denied, denied on all fronts.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b136442165cd44e34ff2cc2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b136442165cd44e34ff2cc2",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "cr06",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Ripped off by false messaging",
+      "titleI18n": [
+        "Ripped off by false messaging",
+        "거짓 안내로 손해"
+      ],
+      "summary": [
+        "Paid for Lite Flex for one name change; HYROX told them to fix the ticket themselves, counted it as the name change, then refused refund or move.",
+        "이름 변경 1회용 Lite Flex를 결제했는데 HYROX가 직접 고치라고 한 뒤 그걸 변경 횟수로 차감하고 환불·일정변경도 거절했다."
+      ],
+      "text": "Paid for Lite Flex for one name change; HYROX told them to fix the ticket themselves, counted it as the name change, then refused refund or move.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/review/hyrox.com",
+      "listingUrl": "https://www.trustpilot.com/review/hyrox.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "st-0f6923a7c220",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Ripped off by false messaging",
+      "titleI18n": [
+        "Ripped off by false messaging",
+        "거짓 안내에 돈을 뜯겼다"
+      ],
+      "summary": [
+        "I paid extra for Lite Flex on my first ever HYROX so I'd have one name change. In November HYROX emailed me saying my ticket wasn't personalised and my entry wasn't valid. I did what they asked andd they then told me that counted as my name change. Nobody told me that at the time.",
+        "생애 첫 HYROX라 이름 변경 한 번을 쓰려고 Lite Flex를 추가 결제했다. 11월에 HYROX가 티켓이 개인화되지 않아 참가가 무효라고 메일을 보내와 요청대로 조치했더니, 그게 곧 내 이름 변경 횟수였다고 한다. 그때는 아무도 그런 말을 하지 않았다."
+      ],
+      "text": "I paid extra for Lite Flex on my first ever HYROX so I'd have one name change. In November HYROX emailed me saying my ticket wasn't personalised and my entry wasn't valid. I did what they asked andd they then told me that counted as my name change. Nobody told me that at the time.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b0964c9358970a07126886c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0964c9358970a07126886c",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-055a9caf2067",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I was booked to take part in Hyrox",
+      "titleI18n": [
+        "I was booked to take part in Hyrox",
+        "HYROX 출전 예약을 해 뒀는데"
+      ],
+      "summary": [
+        "Although my ticket was changed from someone elses name to my name i was rushed by ambulance into hospital last week and had to have an emergency operation which means i can no longer take part! I reached out to Hyrox to explain the situation and although i respect thier rules this was obviously unplanned.",
+        "티켓을 다른 사람 이름에서 내 이름으로 바꿔 둔 상태였는데, 지난주 구급차로 병원에 실려 가 응급 수술을 받게 돼 출전할 수 없게 됐다. HYROX에 사정을 설명하며 규칙은 존중하지만 이건 분명 계획에 없던 일이라고 말했다."
+      ],
+      "text": "Although my ticket was changed from someone elses name to my name i was rushed by ambulance into hospital last week and had to have an emergency operation which means i can no longer take part! I reached out to Hyrox to explain the situation and although i respect thier rules this was obviously unplanned.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b07263df8415f110d35e432",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b07263df8415f110d35e432",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-735b51bc278c",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not accepting early cancellations due",
+      "titleI18n": [
+        "Not accepting early cancellations due",
+        "조기 취소를 받아주지 않는다"
+      ],
+      "summary": [
+        "Not accepting early cancellations.",
+        "조기 취소를 받아주지 않는다."
+      ],
+      "text": "Not accepting early cancellations.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af34505cf4adec0a031b1ce",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af34505cf4adec0a031b1ce",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-5ae12896185f",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Another example of HYROX's complete lack of flexibility or goodwill",
+      "titleI18n": [
+        "Another example of HYROX's complete lack of flexibility or goodwill",
+        "HYROX의 유연성과 선의가 결여된 또 하나의 사례"
+      ],
+      "summary": [
+        "But I wasn't demanding a refund or disputing their terms. I was asking whether, in these circumstances, they might exercise some discretion.We would have been delighted with a credit towards a future event, allowing us to compete together once my wife had recovered. Instead, we've now received two refusals, with no flexibility or alternative offered.",
+        "환불을 요구하거나 약관에 이의를 제기한 것도 아니었다. 이런 상황에서 재량을 발휘해 줄 수 있는지 물었을 뿐이다. 아내가 회복되면 함께 출전할 수 있도록 다음 대회 크레딧이라도 받으면 좋겠다고 했지만, 돌아온 건 유연성도 대안도 없는 두 번의 거절뿐이었다."
+      ],
+      "text": "But I wasn't demanding a refund or disputing their terms. I was asking whether, in these circumstances, they might exercise some discretion.We would have been delighted with a credit towards a future event, allowing us to compete together once my wife had recovered. Instead, we've now received two refusals, with no flexibility or alternative offered.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aeae345af9111b9eb21acc2",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeae345af9111b9eb21acc2",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-babc483592f0",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very disappointing customer service",
+      "titleI18n": [
+        "Very disappointing customer service",
+        "매우 실망스러운 고객 응대"
+      ],
+      "summary": [
+        "I took part in HYROX Barcelona on May 14, 2026 (Open Solo Men, bib number 102021). Unfortunately, my results never appeared, and despite reporting the issue immediately to the event staff, it has still not been resolved.Since then, I have contacted several HYROX departments, sent numerous follow-up emails and provided all the information available to me.",
+        "2026년 5월 14일 HYROX 바르셀로나에 출전했다(오픈 솔로 남자, 배번 102021). 그런데 기록이 끝내 나타나지 않았고, 현장 스태프에게 바로 문제를 알렸는데도 아직 해결되지 않았다. 이후 여러 부서에 연락하고 후속 메일을 수없이 보내며 가진 정보를 다 제공했다."
+      ],
+      "text": "I took part in HYROX Barcelona on May 14, 2026 (Open Solo Men, bib number 102021). Unfortunately, my results never appeared, and despite reporting the issue immediately to the event staff, it has still not been resolved.Since then, I have contacted several HYROX departments, sent numerous follow-up emails and provided all the information available to me.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ae9e1c228fc16c3783296df",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae9e1c228fc16c3783296df",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-6474418eb0ce",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Dreadful customer service",
+      "titleI18n": [
+        "Dreadful customer service",
+        "끔찍한 고객 응대"
+      ],
+      "summary": [
+        "Dreadful customer service. No interest in working with their customers to assist with mistakes",
+        "끔찍한 고객 응대다. 실수를 바로잡으려는 고객과 협력할 의지가 전혀 없다."
+      ],
+      "text": "Dreadful customer service. No interest in working with their customers to assist with mistakes",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ae9df36db7f70b3b0707f7d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae9df36db7f70b3b0707f7d",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "cr05",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Postponed run, never informed",
+      "titleI18n": [
+        "Postponed run, never informed",
+        "연기된 대회, 안내 없음"
+      ],
+      "summary": [
+        "Found out via a friend that the run was postponed; emails and IG messages were ignored, no info on transferring credit.",
+        "지인을 통해 대회 연기를 알았고 메일과 인스타 메시지도 무시당했다. 크레딧 이전 안내도 없다."
+      ],
+      "text": "Found out via a friend that the run was postponed; emails and IG messages were ignored, no info on transferring credit.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/review/www.letsdothis.com",
+      "listingUrl": "https://www.trustpilot.com/review/www.letsdothis.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "st-22a591f955e3",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Poor communication",
+      "titleI18n": [
+        "Poor communication",
+        "형편없는 소통"
+      ],
+      "summary": [
+        "Contacting their Customer Service has proven extremely difficult to know avail their systems are flawed when amendments need to be made. If you are using a monthly subscription for any payment plans you cannot change this until the payments I’ve been made in which time the event could be sold out.",
+        "고객지원에 연락하기가 극도로 어렵고, 변경이 필요할 때 시스템에 결함이 있다. 할부 결제로 월 구독을 쓰는 중이면 결제가 끝날 때까지 변경할 수 없어서 그사이 이벤트가 매진될 수 있다."
+      ],
+      "text": "Contacting their Customer Service has proven extremely difficult to know avail their systems are flawed when amendments need to be made. If you are using a monthly subscription for any payment plans you cannot change this until the payments I’ve been made in which time the event could be sold out.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad6301dcd5721de4f2fa5b6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad6301dcd5721de4f2fa5b6",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "cr07",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "BBB",
+      "rating": 1,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No refund even with medical documentation",
+      "titleI18n": [
+        "No refund even with medical documentation",
+        "의료 서류에도 환불 불가"
+      ],
+      "summary": [
+        "HYROX replied that no refunds or changes are possible without the Flex add-on even with a medical certificate, and offered only a 50% refund as an exception.",
+        "Flex 옵션이 없으면 의료 소견서가 있어도 환불·변경이 안 되고 예외로도 50%만 제안했다."
+      ],
+      "text": "HYROX replied that no refunds or changes are possible without the Flex add-on even with a medical certificate, and offered only a 50% refund as an exception.",
+      "topic": "pricing",
+      "url": "https://www.bbb.org/us/il/chicago/profile/fitness-center/hyrox-0654-1000129288/complaints",
+      "listingUrl": "https://www.bbb.org/us/il/chicago/profile/fitness-center/hyrox-0654-1000129288/complaints",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "cr01",
+      "companyId": "findarace",
+      "company": "FindARace",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unresponsive- my event is in 2 days and…",
+      "titleI18n": [
+        "Unresponsive- my event is in 2 days and…",
+        "무응답, 우리 대회가 이틀 남았는데"
+      ],
+      "summary": [
+        "My event is in 2 days and the post is still pending. Emailed and got no response; they do not approve anything.",
+        "대회가 이틀 남았는데 게시물이 아직 대기 중. 메일해도 답이 없고 승인을 아무것도 안 해준다."
+      ],
+      "text": "My event is in 2 days and the post is still pending. Emailed and got no response; they do not approve anything.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/review/findarace.com",
+      "listingUrl": "https://www.trustpilot.com/review/findarace.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "st-aa2268f7ee59",
+      "companyId": "findarace",
+      "company": "FindARace",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unresponsive- my event is in 2 days and",
+      "titleI18n": [
+        "Unresponsive- my event is in 2 days and",
+        "무응답, 2일 뒤가 내 대회인데"
+      ],
+      "summary": [
+        "Unresponsive- my event is in 2 days and the post is still “pending”. Tried to email them, and got no response. “It’s a new pace where runners can find races in their area…except…they can’t because, they don’t approve anything!”",
+        "무응답이다. 내 대회가 2일 앞인데 게시물은 아직 'pending' 상태다. 메일을 보내도 답이 없다. '러너가 지역 대회를 찾게 해 주는 새 플랫폼'이라는데, 뭐든 승인을 안 해 주니 찾을 수가 없다."
+      ],
+      "text": "Unresponsive- my event is in 2 days and the post is still “pending”. Tried to email them, and got no response. “It’s a new pace where runners can find races in their area…except…they can’t because, they don’t approve anything!”",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6ac8509dc66d8a205a69956a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac8509dc66d8a205a69956a",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-b3d85a61b112",
+      "companyId": "active",
+      "company": "Active.com",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They are a scam they charge my debit card twice and I never received any product",
+      "titleI18n": [
+        "They are a scam they charge my debit card twice and I never received any product",
+        "사기다. 카드에서 두 번 빠져나갔는데 물건은 못 받았다"
+      ],
+      "summary": [
+        "they took $64 out of my account never sent me the t-shirts then a week later they took another $40 out I never received any product you can't contact them there is no customer service phone number",
+        "내 계좌에서 64달러를 빼갔는데 티셔츠를 보내지 않았고, 일주일 뒤 40달러를 더 빼갔다. 물건은 받지도 못했고 연락할 방법도 없다. 고객지원 전화번호조차 없다."
+      ],
+      "text": "they took $64 out of my account never sent me the t-shirts then a week later they took another $40 out I never received any product you can't contact them there is no customer service phone number",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ac32c893bf3faf30c595f26",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac32c893bf3faf30c595f26",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-b140243b276d",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Postponed run",
+      "titleI18n": [
+        "Postponed run",
+        "연기된 러닝 대회"
+      ],
+      "summary": [
+        "Postponed run, which I was not directly informed about but found out about through a friend. I've tried emailing LDT and U&R multiple times, left a review here which I've been told is being deleted despite me adding more info, and I've messaged them on IG - they responded a few times and are now just ignoring me.",
+        "러닝 대회가 연기됐는데 직접 안내를 받지 못했고 지인을 통해 알게 됐다. LDT와 U&R에 여러 번 메일을 보내고 리뷰도 남겼지만 리뷰는 곧 삭제된다고 들었고, 인스타그램 메시지에는 몇 번 답하더니 이제는 그냥 무시한다."
+      ],
+      "text": "Postponed run, which I was not directly informed about but found out about through a friend. I've tried emailing LDT and U&R multiple times, left a review here which I've been told is being deleted despite me adding more info, and I've messaged them on IG - they responded a few times and are now just ignoring me.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6abf47a501cdc2debe8cf42b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6abf47a501cdc2debe8cf42b",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "cr14",
+      "companyId": "townscript",
+      "company": "Townscript",
+      "platform": "PissedConsumer",
+      "rating": 1,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Event cancelled, no refund",
+      "titleI18n": [
+        "Event cancelled, no refund",
+        "대회 취소, 환불 없음"
+      ],
+      "summary": [
+        "Marathon event got cancelled with no refund and no call nine days later.",
+        "마라톤이 취소됐지만 환불도 전화도 없고 9일이 지났다."
+      ],
+      "text": "Marathon event got cancelled with no refund and no call nine days later.",
+      "topic": "pricing",
+      "url": "https://townscript.pissedconsumer.com/review.html",
+      "listingUrl": "https://townscript.pissedconsumer.com/review.html",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "st-f400287d8b64",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Don’t buy the refundme race entry",
+      "titleI18n": [
+        "Don’t buy the refundme race entry",
+        "RefundMe 레이스 참가 보험은 사지 마라"
+      ],
+      "summary": [
+        "Don’t buy the refundme race entry insurance offered by Let’s Do This. Don’t waste your money. If your reason for needing a refund doesn’t match a predefined exact allowable scenario, you will be denied.",
+        "Let's Do This가 파는 RefundMe 레이스 참가 보험은 사지 마라. 돈을 버리는 짓이다. 환불이 필요한 사유가 미리 정해진 허용 시나리오와 정확히 맞지 않으면 거절당한다."
+      ],
+      "text": "Don’t buy the refundme race entry insurance offered by Let’s Do This. Don’t waste your money. If your reason for needing a refund doesn’t match a predefined exact allowable scenario, you will be denied.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ab99c52e12870b09f739f27",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab99c52e12870b09f739f27",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-044472de470f",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unfair and immoral company",
+      "titleI18n": [
+        "Unfair and immoral company",
+        "불공정하고 부도덕한 회사"
+      ],
+      "summary": [
+        "Absolutely horrible company - they sell \"refundable\" tickets that are anything but. If you ask for a refund, they interrogate you and only actually allow the refund under very strict guidelines. Totally misleading and unfair practice.",
+        "정말 끔찍한 회사다. '환불 가능' 티켓을 판다지만 전혀 아니다. 환불을 요청하면 취조하듯 캐묻고 아주 엄격한 기준을 통과해야만 환불해 준다. 완전히 오해를 부르는 불공정한 관행이다."
+      ],
+      "text": "Absolutely horrible company - they sell \"refundable\" tickets that are anything but. If you ask for a refund, they interrogate you and only actually allow the refund under very strict guidelines. Totally misleading and unfair practice.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aaff753ef8f009e2476676c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aaff753ef8f009e2476676c",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-cbae80b95907",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-09-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Truly awful website",
+      "titleI18n": [
+        "Truly awful website",
+        "정말 형편없는 웹사이트"
+      ],
+      "summary": [
+        "Truly awful website, so hard to navigate. Your basket empties itself, difficult to find the event you want.",
+        "정말 형편없는 웹사이트다. 이동하기가 너무 어렵고 장바구니는 저절로 비워진다. 원하는 이벤트를 찾기도 힘들다."
+      ],
+      "text": "Truly awful website, so hard to navigate. Your basket empties itself, difficult to find the event you want.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6aa92f9131852b2ff14eb9c0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa92f9131852b2ff14eb9c0",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-a5a9db8a1b89",
+      "companyId": "findarace",
+      "company": "FindARace",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paid £30 for a 10k event which never",
+      "titleI18n": [
+        "Paid £30 for a 10k event which never",
+        "열리지도 않은 10k 대회에 30파운드를 냈다"
+      ],
+      "summary": [
+        "Paid £30 for a 10k event which never even took place, utter scam website, lesson learned here make sure you know the event has been on before.",
+        "10k 대회 참가비로 30파운드를 냈는데 대회가 열리지도 않았다. 완전히 사기 사이트다. 앞으로는 그 대회가 전에 열린 적이 있는지 먼저 확인하라는 교훈을 얻었다."
+      ],
+      "text": "Paid £30 for a 10k event which never even took place, utter scam website, lesson learned here make sure you know the event has been on before.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a9d33853bde1943da7ce4ff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a9d33853bde1943da7ce4ff",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-4e1a08f1b1a6",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Rubbish",
+      "titleI18n": [
+        "Rubbish",
+        "엉망"
+      ],
+      "summary": [
+        "Hide behind an email address with no telephone number or any other way to contact customer service. Avoid using this company. And Run through",
+        "전화번호도 없이 이메일 주소 뒤에 숨어 있고 고객지원에 연락할 다른 방법도 없다. 이 회사는 피하는 게 좋다."
+      ],
+      "text": "Hide behind an email address with no telephone number or any other way to contact customer service. Avoid using this company. And Run through",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a91b1f82e72766781eea9ff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a91b1f82e72766781eea9ff",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-eee33b600098",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No Compassion or Reasonable",
+      "titleI18n": [
+        "No Compassion or Reasonable",
+        "연민도, 합리적인 배려도 없다"
+      ],
+      "summary": [
+        "I purchased a Women’s Doubles ticket with Lite Flex, but one participant developed an unexpected health condition and could no longer compete.We did not request a refund( which isn’t allowing anyways ) . We only asked for a one-time change to Mixed Doubles or even single so the remaining athlete would not lose her opportunity to compete.",
+        "Lite Flex를 붙여 여자 복식 티켓을 샀는데 한 참가자가 갑작스러운 건강 문제로 출전할 수 없게 됐다. 환불은 요구하지도 않았다. 남은 선수라도 출전 기회를 잃지 않도록 혼성 복식이나 싱글로 1회 변경만 요청했다."
+      ],
+      "text": "I purchased a Women’s Doubles ticket with Lite Flex, but one participant developed an unexpected health condition and could no longer compete.We did not request a refund( which isn’t allowing anyways ) . We only asked for a one-time change to Mixed Doubles or even single so the remaining athlete would not lose her opportunity to compete.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a8f1d68a8c0e24441860129",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8f1d68a8c0e24441860129",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-0132d945c082",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Really disappointing customer service",
+      "titleI18n": [
+        "Really disappointing customer service",
+        "정말 실망스러운 고객 응대"
+      ],
+      "summary": [
+        "I paid extra for the Flex option and tried to cancel the day before the deadline due to injury. When I couldn't find a way to cancel through my booking, I tried again the following morning and then contacted HYROX through social media, politely and multiple times, simply asking how I could contact someone to deal with the cancellation.",
+        "부상 때문에 Flex 옵션을 추가 결제해 둔 상태로 마감 하루 전날 취소하려 했다. 예약 화면에서 취소할 방법을 찾지 못해 다음 날 아침 다시 시도했고, 소셜미디어로 여러 번 정중하게 연락해 취소 담당자에게 어떻게 연락하면 되는지 물었다."
+      ],
+      "text": "I paid extra for the Flex option and tried to cancel the day before the deadline due to injury. When I couldn't find a way to cancel through my booking, I tried again the following morning and then contacted HYROX through social media, politely and multiple times, simply asking how I could contact someone to deal with the cancellation.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8c77ff76536c975deda11b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8c77ff76536c975deda11b",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-5369a3940439",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible customer service",
+      "titleI18n": [
+        "Terrible customer service",
+        "형편없는 고객 응대"
+      ],
+      "summary": [
+        "Lets do this can not even answer my emails I have a credit which is not showing on my account I wanted to transfer to an event. No response they have taken my money I will not use them again terrible service",
+        "이 업체는 내 이메일에 답도 못 한다. 계정에도 보이지 않는 크레딧을 다른 이벤트로 옮기고 싶었는데 응답이 없다. 돈은 가져갔고 다시는 이용하지 않을 것이다. 형편없는 서비스다."
+      ],
+      "text": "Lets do this can not even answer my emails I have a credit which is not showing on my account I wanted to transfer to an event. No response they have taken my money I will not use them again terrible service",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8894904100ae2ec800be98",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8894904100ae2ec800be98",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "cr13",
+      "companyId": "runsignup",
+      "company": "RunSignup",
+      "platform": "BBB",
+      "rating": 1,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Donations taxed, told to refund out of pocket",
+      "titleI18n": [
+        "Donations taxed, told to refund out of pocket",
+        "기부금에 과세, 자기 돈으로 환불 요구"
+      ],
+      "summary": [
+        "An organiser says donations received through RunSignup were taxed and they were told to refund donors from their own pocket.",
+        "주최자가 RunSignup으로 받은 기부금에 세금이 붙었고 기부자에게 자기 돈으로 환불하라는 말을 들었다."
+      ],
+      "text": "An organiser says donations received through RunSignup were taxed and they were told to refund donors from their own pocket.",
+      "topic": "value",
+      "url": "https://www.bbb.org/us/nj/moorestown/profile/event-planner/runsignupcom-0221-90169521/complaints",
+      "listingUrl": "https://www.bbb.org/us/nj/moorestown/profile/event-planner/runsignupcom-0221-90169521/complaints",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "st-7a9303792d52",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Cancelled an event and stole my money",
+      "titleI18n": [
+        "Cancelled an event and stole my money",
+        "이벤트를 취소하고 돈을 가져갔다"
+      ],
+      "summary": [
+        "Cancelled an event and stole my money, theyve been avoiding emails for weeks from myself, id advise not using this conpany.",
+        "이벤트를 취소하고 내 돈을 가져갔다. 몇 주째 내 이메일을 피하고 있다. 이 회사는 쓰지 말라고 권하고 싶다."
+      ],
+      "text": "Cancelled an event and stole my money, theyve been avoiding emails for weeks from myself, id advise not using this conpany.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a79d24d3957612f96e739d7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a79d24d3957612f96e739d7",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-c61e2c2b0324",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible support",
+      "titleI18n": [
+        "Terrible support",
+        "형편없는 지원"
+      ],
+      "summary": [
+        "I ACCIDENTALLY made a second booking quickly noticed after a few seconds and I contacted the brand and they said NO! Horrible - be careful with ALL running events with this business",
+        "실수로 예약을 한 번 더 했는데 몇 초 뒤 바로 알아채고 업체에 연락했더니 거절당했다. 최악이다. 이 업체가 운영하는 러닝 이벤트는 전부 조심해야 한다."
+      ],
+      "text": "I ACCIDENTALLY made a second booking quickly noticed after a few seconds and I contacted the brand and they said NO! Horrible - be careful with ALL running events with this business",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a75ce4442bbf09b90a9942c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a75ce4442bbf09b90a9942c",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-455e105dddf2",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Zero stars",
+      "titleI18n": [
+        "Zero stars",
+        "별점 0개"
+      ],
+      "summary": [
+        "I needed to cancel two places in an event, the only option was to get credit, but there's no way to actually apply it when booking. So the \"credit\" is effectively useless. Feels like a scam.",
+        "이벤트 참가 자리 두 개를 취소해야 했는데 유일한 선택지는 크레딧을 받는 것이었고, 정작 예약할 때 그 크레딧을 적용할 방법이 없다. 결국 크레딧은 쓸모가 없다. 사기처럼 느껴진다."
+      ],
+      "text": "I needed to cancel two places in an event, the only option was to get credit, but there's no way to actually apply it when booking. So the \"credit\" is effectively useless. Feels like a scam.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a72f9942f9d09ed77452029",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a72f9942f9d09ed77452029",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-25bf7f778a99",
+      "companyId": "letsdothis",
+      "company": "Let's Do This",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "If I could give zero I would",
+      "titleI18n": [
+        "If I could give zero I would",
+        "0점을 줄 수 있다면 0점"
+      ],
+      "summary": [
+        "Customer service is non existent. Still waiting for a refund after the 2 day period they quote. They want a copy of your medical records for refund which is a massive invasion of privacy.",
+        "고객지원은 아예 없다. 안내된 2일이 지났는데도 환불을 기다리는 중이다. 환불받으려면 의료 기록 사본을 내라고 하는데 이건 심각한 사생활 침해다."
+      ],
+      "text": "Customer service is non existent. Still waiting for a refund after the 2 day period they quote. They want a copy of your medical records for refund which is a massive invasion of privacy.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a6b61cfdd359e2e21d397b5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a6b61cfdd359e2e21d397b5",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-e73da78d3795",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No Respect For HYROX",
+      "titleI18n": [
+        "No Respect For HYROX",
+        "HYROX에 대한 존경심을 잃었다"
+      ],
+      "summary": [
+        "I emailed Hyrox to ask whether they would consider a partial refund, to participate in a future competition, or an accommodation. I was responded to with, among other things, a portion of their Terms and Conditions. I was never informed as to what accommodations were available to me.",
+        "부분 환불이나 다음 대회 참가, 아니면 어떤 조치라도 가능한지 HYROX에 메일로 물었다. 돌아온 답은 이용약관 일부를 붙여 보내는 것뿐이었고, 어떤 선택지가 있는지는 끝내 알려주지 않았다."
+      ],
+      "text": "I emailed Hyrox to ask whether they would consider a partial refund, to participate in a future competition, or an accommodation. I was responded to with, among other things, a portion of their Terms and Conditions. I was never informed as to what accommodations were available to me.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a569a3e31bc451aa344e6cc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a569a3e31bc451aa344e6cc",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-ebb8d3dfadf4",
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You could die and they won't give you a refund/exchange",
+      "titleI18n": [
+        "You could die and they won't give you a refund/exchange",
+        "죽을 것 같아도 환불도 교환도 안 된다"
+      ],
+      "summary": [
+        "Contacted Hyrox to explain the situation and all i kept getting back was \"strict 1 week prior to event no changes policy\" I understand having general rules like this in place but surely there are some exceptions.",
+        "사정을 설명하려고 HYROX에 연락했지만 돌아온 답은 '대회 1주일 전부터는 어떤 변경도 불가'라는 정책뿐이었다. 이런 기본 규칙이 있는 건 이해하지만 예외는 있어야 하는 것 아니냐."
+      ],
+      "text": "Contacted Hyrox to explain the situation and all i kept getting back was \"strict 1 week prior to event no changes policy\" I understand having general rules like this in place but surely there are some exceptions.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a4cd2edb279d1da56ad746e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a4cd2edb279d1da56ad746e",
+      "collectedAt": "2026-12-24"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "findarace",
+      "company": "FindARace",
+      "platform": "Trustpilot",
+      "rating": 3.5,
+      "reviewCount": 12,
+      "url": "https://www.trustpilot.com/review/findarace.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "hyrox",
+      "company": "HYROX",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 56,
+      "url": "https://www.trustpilot.com/review/hyrox.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "active",
+      "company": "Active.com",
+      "platform": "ComplaintsBoard",
+      "rating": 2,
+      "reviewCount": 62,
+      "url": "https://www.complaintsboard.com/active-network-b103978",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "companyId": "ultrasignup",
+      "company": "UltraSignup",
+      "platform": "RaceDirectorsHQ",
+      "rating": 4.7,
+      "reviewCount": 6,
+      "url": "https://www.racedirectorshq.com/reviews/ultrasignup-794",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-23",
+    "pages": [],
+    "counts": {
+      "hyrox": 16,
+      "letsdothis": 13,
+      "findarace": 3,
+      "active": 1,
+      "townscript": 1,
+      "runsignup": 1
+    }
+  },
+  "brandLogos": {
+    "findarace": "",
+    "hyrox": "",
+    "active": "",
+    "ultrasignup": ""
+  },
+  "names": {
+    "endurace-pro": "endurace.pro",
+    "findarace": "FindARace",
+    "hyrox": "HYROX",
+    "active": "Active.com",
+    "ultrasignup": "UltraSignup",
+    "ahotu": "Ahotu",
+    "letsdothis": "Let's Do This",
+    "runsignup": "RunSignup",
+    "townscript": "Townscript",
+    "raceraves": "RaceRaves"
+  },
+  "profiles": {
+    "endurace-pro": {
+      "model": [
+        "Endurance race discovery & registration marketplace",
+        "지구력 레이스 탐색·참가신청 마켓플레이스"
+      ],
+      "price": [
+        "From Free",
+        "시작가 Free"
+      ],
+      "priceUrl": "https://endurace.pro/free-event-listing",
+      "difference": [
+        "Endurance-sports race discovery marketplace: a free global race calendar (running, triathlon, cycling, hybrid fitness, trail, OCR, swimming, multisport, virtual, ultra, adventure) with organizer profiles and an optional paid race-registration console for organizers.",
+        "지구력 스포츠 대회 탐색 마켓플레이스. 러닝·트라이애슬론·사이클링·하이브리드 피트니스·트레일·OCR·수영·멀티스포츠 등 전 세계 레이스를 무료로 검색하는 캘린더와 주최자 프로필, 그리고 주최자용 유료 참가신청 콘솔(선택)을 제공한다."
+      ]
+    }
+  },
+  "ownId": "endurace-pro"
+}

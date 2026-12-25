@@ -1,0 +1,59 @@
+.searches {
+  flex: 1;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: start;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+:global([data-race-search-demand]) .searches thead {
+  background: transparent;
+}
+
+.searches :is(th, td) {
+  height: auto;
+  border: 0;
+  padding: 2px 0;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.searches thead th {
+  color: var(--db-muted);
+  font-size: 10px;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+.searches thead th:last-child,
+.searches tbody td:last-child {
+  text-align: end;
+}
+
+.searches tbody th {
+  font: inherit;
+  white-space: nowrap;
+}
+
+.searches tbody td:last-child {
+  white-space: nowrap;
+}
+
+.searches .bar {
+  width: 100%;
+  min-width: 28px;
+  padding-inline: 8px;
+}
+
+.description {
+  text-wrap: pretty;
+  word-break: keep-all;
+}
+
+@media (max-height: 850px), (min-width: 721px) and (max-width: 1100px) {
+  .searches {
+    font-size: 11px;
+    line-height: 14px;
+  }
+}

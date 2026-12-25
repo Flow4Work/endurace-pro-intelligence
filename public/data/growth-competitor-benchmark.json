@@ -1,0 +1,163 @@
+{
+  "period": "2026-12",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "endurace.pro",
+      "domain": "endurace.pro",
+      "visits": 0,
+      "mom": 0,
+      "search": null,
+      "direct": null,
+      "source": "",
+      "period": "2026-12",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Ahotu",
+      "domain": "ahotu.com",
+      "visits": 348690,
+      "mom": -33.35,
+      "search": 59.9,
+      "direct": 20.1,
+      "source": "https://www.ahotu.com/ko",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Global endurance race calendar with 29 sports and 197+ countries, star ratings and price-guaranteed entries, localized into 9 languages (its Korean UI is what this machine gets)."
+    },
+    {
+      "name": "Find a Race",
+      "domain": "findarace.com",
+      "visits": 781650,
+      "mom": -21.3,
+      "search": 72.2,
+      "direct": 18.6,
+      "source": "https://findarace.com/running-events",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "UK-centric race listing (runs, rides, triathlons, OCR, swims) with a map, star ratings and GBP prices; closest rival to endurace on listing volume."
+    },
+    {
+      "name": "RaceRaves",
+      "domain": "raceraves.com",
+      "visits": 115710,
+      "mom": -2.8,
+      "search": 76.4,
+      "direct": 16.5,
+      "source": "https://raceraves.com/find-a-race/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Race directory built around runner reviews: rate and review races, personal staging area dashboard, races by US state and a 50-states map."
+    },
+    {
+      "name": "Running in the USA",
+      "domain": "runningintheusa.com",
+      "visits": 277260,
+      "mom": -20,
+      "search": 61.2,
+      "direct": 28.3,
+      "source": "https://www.runningintheusa.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "US-only race directory that publishes its own inventory by type and a clubs directory; self-described largest online directory of races and clubs."
+    },
+    {
+      "name": "MarathonGuide",
+      "domain": "marathonguide.com",
+      "visits": 244110,
+      "mom": -0.36,
+      "search": 83.2,
+      "direct": 12.3,
+      "source": "https://www.marathonguide.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Marathon and half-marathon directory with a 15,000+ marathon claim, race reviews and results."
+    },
+    {
+      "name": "RunSignup",
+      "domain": "runsignup.com",
+      "visits": 11440000,
+      "mom": 7.6,
+      "search": 29.7,
+      "direct": 41.3,
+      "source": "https://runsignup.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Large US registration platform whose public site also acts as a race directory (30,000+ events claim)."
+    },
+    {
+      "name": "Let's Do This",
+      "domain": "letsdothis.com",
+      "visits": 1250000,
+      "mom": -48.29,
+      "search": 18,
+      "direct": 31,
+      "source": "https://www.letsdothis.com/gb",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Now positions itself as an 'AI Registration Platform' for organizers with an AI growth agent (Nova), reports and email tools; still runs a race calendar."
+    },
+    {
+      "name": "ACTIVE",
+      "domain": "active.com",
+      "visits": 3060000,
+      "mom": -9.5,
+      "search": 16.3,
+      "direct": 48.8,
+      "source": "https://www.active.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Legacy US registration and race-finder site with huge direct traffic and training/camp content."
+    },
+    {
+      "name": "RaceRoster",
+      "domain": "raceroster.com",
+      "visits": 4060000,
+      "mom": -16.94,
+      "search": 19.7,
+      "direct": 40.4,
+      "source": "https://raceroster.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Registration platform for events with a discover/calendar side, strong in Canada and Australia."
+    },
+    {
+      "name": "Raceentry",
+      "domain": "raceentry.com",
+      "visits": 107910,
+      "mom": -10.03,
+      "search": 36.9,
+      "direct": 27.2,
+      "source": "https://www.raceentry.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "US registration site with an event directory; small but steady search traffic."
+    },
+    {
+      "name": "World's Marathons",
+      "domain": "worldsmarathons.com",
+      "visits": 217120,
+      "mom": -6.41,
+      "search": 71.6,
+      "direct": 18.9,
+      "source": "https://www.worldsmarathons.com/",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Running-events calendar with a travel/booking angle (tour packages) for destination races."
+    },
+    {
+      "name": "MeraEvents",
+      "domain": "meraevents.com",
+      "visits": 40010,
+      "mom": -38.13,
+      "search": 39.7,
+      "direct": 43.9,
+      "source": "https://www.meraevents.com/sports",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "India event-ticketing platform that also lists marathons and sporting events; endurace's own blog compares itself to this India registration lane."
+    }
+  ]
+}
