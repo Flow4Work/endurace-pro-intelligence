@@ -23,3 +23,9 @@ seed/*
 **/*.key
 **/*.pfx
 **/*.p12
+
+!data
+data/*
+!data/pm-competition.json
+!data/pm-expansion.json
+!data/pm-race-trends.json

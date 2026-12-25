@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-24",
+  "unlisted": 8995,
+  "listed": 3403,
+  "total": 12398,
+  "heroNoteEn": "Difference between 12,398 Ahotu listings and 3,403 Endurace listings. The lists were not matched race by race.",
+  "heroNoteKo": "Ahotu 12,398개와 Endurace 3,403개의 등록 수 차이. 대회 단위로 대조하지 않았다.",
+  "totalNoteEn": "Ahotu public US calendar: running + trail running, upcoming races only · counted 2026-12-24.",
+  "totalNoteKo": "Ahotu 공개 미국 캘린더: 러닝 + 트레일 러닝, 향후 레이스만 · 2026-12-24 집계.",
+  "listedNoteEn": "endurace.pro events sitemap: US running 2,006 + trail 646 + ultra 751, all future-dated · recounted 2026-12-24.",
+  "listedNoteKo": "endurace.pro 이벤트 사이트맵: 미국 러닝 2,006 + 트레일 646 + 울트라 751, 전부 예정 분 · 2026-12-24 재집계.",
+  "topRegion": {
+    "name": "Texas",
+    "nameKo": "텍사스",
+    "code": "TX",
+    "unlisted": 817,
+    "rival": 1060,
+    "ours": 243,
+    "detailEn": "Texas: Ahotu 1,060 upcoming race listings − Endurace 243 = a gap of 817. Next: Florida 722, California 577.",
+    "detailKo": "텍사스는 Ahotu 1,060개와 Endurace 243개로 등록 수 차이는 817개다. 다음은 플로리다 722개, 캘리포니아 577개다."
+  },
+  "organizers": {
+    "missing": 1432,
+    "distinct": 1462,
+    "withPages": 30,
+    "noteEn": "1,462 distinct organizers are attached to the 3,399 sampled US upcoming race pages, but only 30 of them have an organizer page on endurace.pro.",
+    "noteKo": "미국 예정 대회 페이지 3,399건에 연결된 고유 주최사는 1,462개인데, endurace.pro에 주최사 페이지가 개설된 곳은 30개뿐이다."
+  },
+  "states": [
+    { "code": "TX", "name": "Texas", "nameKo": "텍사스", "rival": 1060, "ours": 243, "unlisted": 817 },
+    { "code": "FL", "name": "Florida", "nameKo": "플로리다", "rival": 1054, "ours": 332, "unlisted": 722 },
+    { "code": "CA", "name": "California", "nameKo": "캘리포니아", "rival": 912, "ours": 335, "unlisted": 577 },
+    { "code": "GA", "name": "Georgia", "nameKo": "조지아", "rival": 580, "ours": 138, "unlisted": 442 },
+    { "code": "MI", "name": "Michigan", "nameKo": "미시간", "rival": 478, "ours": 57, "unlisted": 421 },
+    { "code": "OH", "name": "Ohio", "nameKo": "오하이오", "rival": 477, "ours": 64, "unlisted": 413 },
+    { "code": "NC", "name": "North Carolina", "nameKo": "노스캐롤라이나", "rival": 503, "ours": 124, "unlisted": 379 },
+    { "code": "NY", "name": "New York", "nameKo": "뉴욕", "rival": 447, "ours": 85, "unlisted": 362 },
+    { "code": "PA", "name": "Pennsylvania", "nameKo": "펜실베이니아", "rival": 423, "ours": 96, "unlisted": 327 },
+    { "code": "NJ", "name": "New Jersey", "nameKo": "뉴저지", "rival": 340, "ours": 54, "unlisted": 286 }
+  ],
+  "sources": {
+    "ahotuCalendar": "https://www.ahotu.com/ko/calendar/usa?sports=running,trail-running&years=future-races",
+    "enduraceSitemap": "https://endurace.pro/sitemaps/events.xml",
+    "stateMethod": "endurace state split measured from 3,399 of 3,403 event pages (JSON-LD addressRegion); Ahotu per-state counts read from the public state calendars (20 states)."
+  }
+}

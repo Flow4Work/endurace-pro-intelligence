@@ -13,7 +13,10 @@ tsconfig.parallel-*.json
 !.env.example
 
 # local SQLite working copy (seed/workspace.sqlite is the deployment snapshot)
-/data/
+/data/*
+!/data/pm-competition.json
+!/data/pm-expansion.json
+!/data/pm-race-trends.json
 
 # local tooling
 .vercel

@@ -1,0 +1,270 @@
+{
+  "checkedAt": "2026-12-24",
+  "basis": {
+    "en": "Upcoming US running events (road, trail, ultra) · each site's own listing · counted 2026-12-24",
+    "ko": "미국 예정 러닝 대회 · 사이트별 공개 리스팅 · 2026-12-24"
+  },
+  "goal": {
+    "metric": "US running race listings published on the platform (upcoming, US, road/trail/ultra)",
+    "metricKo": "플랫폼에 게시된 미국 러닝 레이스 리스팅(예정, 미국, 로드·트레일·울트라)",
+    "unit": "race listings",
+    "unitKo": "레이스 리스팅",
+    "baseline": 3403,
+    "baselineDisplay": "3,403",
+    "baselineSource": "https://endurace.pro/sitemaps/events.xml",
+    "baselineNote": "Events sitemap recounted 2026-12-24 (evening): 5,593 events in total; United States running (2,006) + trail (646) + ultra (751) = 3,403, all future-dated.",
+    "label": "Race listing coverage",
+    "labelKo": "레이스 리스팅 커버리지"
+  },
+  "coverage": {
+    "ours": {
+      "name": "endurace.pro",
+      "value": 3403,
+      "display": "3,403",
+      "sourceUrl": "https://endurace.pro/sitemaps/events.xml",
+      "note": "US running 2,006 + trail 646 + ultra 751 from the public events sitemap (5,593 events worldwide, all sports)."
+    },
+    "rivals": [
+      {
+        "name": "RaceRaves",
+        "value": 2822,
+        "display": "2,822",
+        "sourceUrl": "https://raceraves.com/find-a-race/",
+        "note": "Filter: USA + road + trail, upcoming — \"Showing 1–20 of 2,822 results for upcoming road, trail races in USA\"."
+      },
+      {
+        "name": "Find a Race",
+        "value": 7972,
+        "display": "7,972",
+        "sourceUrl": "https://findarace.com/us/running",
+        "note": "US running listing — \"Showing 1–40 of 7,972 events\"."
+      },
+      {
+        "name": "Ahotu",
+        "value": 12398,
+        "display": "12,398",
+        "sourceUrl": "https://www.ahotu.com/ko/calendar/usa?sports=running,trail-running&years=future-races",
+        "note": "United States, sports = running + trail running, upcoming only — \"12,398 events\" (recounted 2026-12-24 evening)."
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Running in the USA",
+        "value": 47203,
+        "display": "47.2K",
+        "reason": "Directory count of \"Classic Races\" also includes relays, kids runs, stair climbs and track meets; no date filter, so it is not on the same basis."
+      },
+      {
+        "name": "RunSignup",
+        "value": 30000,
+        "display": "30K+",
+        "reason": "Only a marketing total (\"30,000+ Events\"), with no US / running / upcoming breakdown."
+      },
+      {
+        "name": "MarathonGuide",
+        "value": 15000,
+        "display": "15K+",
+        "reason": "\"15,000+ marathons\" includes past races and results."
+      },
+      {
+        "name": "Find a Race (UK)",
+        "value": 1712,
+        "display": "1,712",
+        "reason": "UK listing (\"1,712 events\"), outside the US basis."
+      }
+    ]
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "ours",
+        "name": "Endurace"
+      },
+      {
+        "id": "ahotu",
+        "name": "Ahotu"
+      },
+      {
+        "id": "raceraves",
+        "name": "RaceRaves"
+      },
+      {
+        "id": "findarace",
+        "name": "Find a Race"
+      }
+    ],
+    "rows": [
+      {
+        "id": "search",
+        "label": "Search filters",
+        "labelKo": "대회 검색·필터",
+        "cells": {
+          "ours": {
+            "v": "yes",
+            "note": "Events filters: organizer, distance, dates, 10 discipline chips, location + nearby radius."
+          },
+          "ahotu": {
+            "v": "yes",
+            "note": "Sport, distance, year/month, continent, country, region, city."
+          },
+          "raceraves": {
+            "v": "yes",
+            "note": "Distance, terrain, region, ZIP code, date."
+          },
+          "findarace": {
+            "v": "yes",
+            "note": "Distance, place, date, race type (5k, 10k, half, marathon, trail, triathlon…)."
+          }
+        }
+      },
+      {
+        "id": "map",
+        "label": "Map",
+        "labelKo": "지도 탐색",
+        "cells": {
+          "ours": {
+            "v": "no",
+            "note": "The /events page has no map; it offers a location box with a nearby search only."
+          },
+          "ahotu": {
+            "v": "yes",
+            "note": "Map view (\"지도 보기\") on the calendar and map links on race cards."
+          },
+          "raceraves": {
+            "v": "no",
+            "note": "No map view on Find a Race (Google Maps loads for the location field only)."
+          },
+          "findarace": {
+            "v": "yes",
+            "note": "Map control on race pages."
+          }
+        }
+      },
+      {
+        "id": "reviews",
+        "label": "Reviews",
+        "labelKo": "참가자 리뷰",
+        "cells": {
+          "ours": {
+            "v": "no",
+            "note": "Race pages have a Reviews section, but every page checked reads \"No reviews yet\"."
+          },
+          "ahotu": {
+            "v": "yes",
+            "note": "Star ratings on race cards and reviews on race pages."
+          },
+          "raceraves": {
+            "v": "yes",
+            "note": "Overall + difficulty/scenery/production/swag ratings and written reviews."
+          },
+          "findarace": {
+            "v": "yes",
+            "note": "Ratings and first-hand event reviews."
+          }
+        }
+      },
+      {
+        "id": "accuracy",
+        "label": "Info accuracy",
+        "labelKo": "정보 정확성",
+        "cells": {
+          "ours": {
+            "v": "partial",
+            "note": "Fee and registration status on 78% of race pages (94/120); every listing shows a 5:30 am placeholder start time."
+          },
+          "ahotu": {
+            "v": "yes",
+            "note": "Per-distance start times (e.g. 10:00) and a \"from\" price on the race page."
+          },
+          "raceraves": {
+            "v": "partial",
+            "note": "Date, city, distances, terrain, weather; no start time or fee."
+          },
+          "findarace": {
+            "v": "yes",
+            "note": "Start time, price range, On Sale status, organizer."
+          }
+        }
+      },
+      {
+        "id": "registration",
+        "label": "Registration",
+        "labelKo": "참가 신청 절차",
+        "cells": {
+          "ours": {
+            "v": "partial",
+            "note": "Register button sends the athlete to the organizer's own registration page."
+          },
+          "ahotu": {
+            "v": "yes",
+            "note": "Own checkout for bookable races (\"Ahotu checkout\" filter)."
+          },
+          "raceraves": {
+            "v": "partial",
+            "note": "REGISTER NOW links out to the organizer (e.g. RunSignup)."
+          },
+          "findarace": {
+            "v": "yes",
+            "note": "Books the entry on Find a Race (fee shown, discounts)."
+          }
+        }
+      }
+    ]
+  },
+  "quality": {
+    "checkedAt": "2026-12-24",
+    "sample": 120,
+    "method": "Random sample of 120 public race pages from endurace.pro/sitemaps/events.xml, fetched 2026-12-24. Fields read from the page SportsEvent structured data; the registration link was checked for an HTTP 200 response.",
+    "rows": [
+      {
+        "id": "fee",
+        "label": "Entry fee",
+        "labelKo": "참가비 정보",
+        "n": 94,
+        "pct": 78,
+        "note": "94 of 120 pages publish a price."
+      },
+      {
+        "id": "status",
+        "label": "Registration status",
+        "labelKo": "신청 가능 상태",
+        "n": 94,
+        "pct": 78,
+        "note": "94 of 120 pages publish availability (open, coming soon, closed, sold out)."
+      },
+      {
+        "id": "venue",
+        "label": "Venue & date",
+        "labelKo": "개최 장소·날짜",
+        "n": 120,
+        "pct": 100,
+        "note": "120 of 120 pages publish the venue and date."
+      },
+      {
+        "id": "link",
+        "label": "Working register link",
+        "labelKo": "정상 신청 링크",
+        "n": 90,
+        "pct": 75,
+        "note": "90 of 120 pages link to a registration page that returned HTTP 200 (4 more returned 403 to an automated check)."
+      },
+      {
+        "id": "organizer",
+        "label": "Official organizer",
+        "labelKo": "공식 주최자 정보",
+        "n": 120,
+        "pct": 100,
+        "note": "120 of 120 pages name the organizer and link its organizer profile."
+      }
+    ]
+  },
+  "nearest": [
+    {
+      "name": "Find a Race",
+      "value": 7972,
+      "display": "7,972",
+      "sourceUrl": "https://findarace.com/us/running",
+      "note": "US running listing — \"Showing 1–40 of 7,972 events\"."
+    }
+  ]
+}
